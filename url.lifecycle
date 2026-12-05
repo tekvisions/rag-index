@@ -388,6 +388,29 @@
         }
       ],
       "evidence_sha256": "41ee1cc86fbaf1633371c81b05d5e5fd25edfe3141a2b96ce302025fdb7d5bfa"
+    },
+    {
+      "slug": "deuz-ai-deuz-sdk",
+      "entity": "Deuz-AI/Deuz-SDK",
+      "canonical_url": "https://rag.kymatalabs.com/p/deuz-ai-deuz-sdk/",
+      "repository": "https://github.com/Deuz-AI/Deuz-SDK",
+      "summary": "Publisher description of Deuz-AI/Deuz-SDK: TypeScript AI SDK and agent framework with zero dependencies. Build production AI agents and multi-agent swarms: durable execution, long-term memory, hybrid RAG, MCP client/server, A2A, human-in-the-loop approvals, CodeAct sandboxes, realtime voice. One streaming API, 29 providers: Claude, GPT, Gemini, Grok, DeepSeek, Ollama. Node, Bun, Deno, edge. The saved 2026-12-04 catalog classified it under RAG Frameworks.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for RAG Frameworks work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-04T17:44:14.146347+00:00",
+      "reviewed_on": "2026-12-05",
+      "last_successful_source_commit": "a9cce8db744a6819464f65bd406009f112f11ab7",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-05 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/Deuz-AI/Deuz-SDK/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "8c7f4d93dd1ed93f11023b011e795aed28997a45caaa68d15d807e51e04ec685",
+          "blob_sha": "ce3975c60f632b28c9728fae3299319460b6a2d3"
+        }
+      ],
+      "evidence_sha256": "8c7f4d93dd1ed93f11023b011e795aed28997a45caaa68d15d807e51e04ec685"
     }
   ],
   "retirements": [],
