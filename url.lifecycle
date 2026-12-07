@@ -411,6 +411,29 @@
         }
       ],
       "evidence_sha256": "8c7f4d93dd1ed93f11023b011e795aed28997a45caaa68d15d807e51e04ec685"
+    },
+    {
+      "slug": "usemoss-moss",
+      "entity": "usemoss/moss",
+      "canonical_url": "https://rag.kymatalabs.com/p/usemoss-moss/",
+      "repository": "https://github.com/usemoss/moss",
+      "summary": "Publisher description of usemoss/moss: The retrieval layer for production AI systems. Lightning-fast (<10ms) search without vector databases. Built for browser, edge, on-device, and cloud. The saved 2026-12-06 catalog classified it under Vector Databases.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Vector Databases work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-06T17:40:37.227912+00:00",
+      "reviewed_on": "2026-12-07",
+      "last_successful_source_commit": "9502dfc771aad192505cfb529a433b9eec0159b0",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-07 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/usemoss/moss/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "88c2a82c204ef3f3a5b0a6f0155277192bfeb725ab6736f136f67c57b31c717c",
+          "blob_sha": "b067c9d4ec41a4311a73b51a8ace977a01380678"
+        }
+      ],
+      "evidence_sha256": "88c2a82c204ef3f3a5b0a6f0155277192bfeb725ab6736f136f67c57b31c717c"
     }
   ],
   "retirements": [],
