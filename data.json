@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-07T22:31:44.008150+00:00",
+ "generated_at": "2026-12-08T21:10:45.505546+00:00",
  "count": 221,
  "categories": [
   {
    "name": "Retrieval & Search",
-   "count": 50
+   "count": 49
   },
   {
    "name": "Vector Databases",
-   "count": 47
+   "count": 45
   },
   {
    "name": "Reranking",
@@ -16,19 +16,19 @@
   },
   {
    "name": "RAG Frameworks",
-   "count": 32
+   "count": 33
   },
   {
    "name": "Embeddings",
    "count": 24
   },
   {
-   "name": "Ingestion & Parsing",
-   "count": 17
+   "name": "Graph RAG",
+   "count": 18
   },
   {
-   "name": "Graph RAG",
-   "count": 16
+   "name": "Ingestion & Parsing",
+   "count": 17
   },
   {
    "name": "Collections",
@@ -43,12 +43,12 @@
    "url": "https://github.com/Graphify-Labs/graphify",
    "owner": "Graphify-Labs",
    "owner_avatar": "https://avatars.githubusercontent.com/u/297659074?v=4",
-   "stars": 158164,
-   "forks": 15216,
-   "open_issues": 1872,
+   "stars": 158584,
+   "forks": 15267,
+   "open_issues": 1903,
    "language": "Python",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-06T12:16:56Z",
+   "pushed_at": "2026-12-07T23:15:23Z",
    "created_at": "2026-04-03T15:49:07Z",
    "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
    "topics": [
@@ -84,12 +84,12 @@
    "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
    "owner": "Shubhamsaboo",
    "owner_avatar": "https://avatars.githubusercontent.com/u/31396011?v=4",
-   "stars": 147158,
-   "forks": 21737,
-   "open_issues": 66,
+   "stars": 147246,
+   "forks": 21751,
+   "open_issues": 26,
    "language": "Python",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-05T06:13:02Z",
+   "pushed_at": "2026-12-08T21:01:29Z",
    "created_at": "2024-04-29T05:30:25Z",
    "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
    "topics": [
@@ -99,7 +99,7 @@
     "rag"
    ],
    "category": "Collections",
-   "momentum": 86,
+   "momentum": 87,
    "rank": 2
   },
   {
@@ -109,12 +109,12 @@
    "url": "https://github.com/infiniflow/ragflow",
    "owner": "infiniflow",
    "owner_avatar": "https://avatars.githubusercontent.com/u/69962740?v=4",
-   "stars": 95279,
-   "forks": 11546,
-   "open_issues": 1365,
+   "stars": 95320,
+   "forks": 11556,
+   "open_issues": 1357,
    "language": "Go",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-07T13:10:48Z",
+   "pushed_at": "2026-12-08T13:09:32Z",
    "created_at": "2023-12-12T06:13:13Z",
    "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
    "topics": [
@@ -146,9 +146,9 @@
    "url": "https://github.com/PaddlePaddle/PaddleOCR",
    "owner": "PaddlePaddle",
    "owner_avatar": "https://avatars.githubusercontent.com/u/23534030?v=4",
-   "stars": 93951,
-   "forks": 11772,
-   "open_issues": 304,
+   "stars": 94021,
+   "forks": 11782,
+   "open_issues": 308,
    "language": "Python",
    "license": "Apache-2.0",
    "pushed_at": "2026-12-03T07:14:18Z",
@@ -180,12 +180,12 @@
    "url": "https://github.com/headroomlabs-ai/headroom",
    "owner": "headroomlabs-ai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/294291659?v=4",
-   "stars": 81683,
-   "forks": 6448,
-   "open_issues": 401,
+   "stars": 81748,
+   "forks": 6455,
+   "open_issues": 393,
    "language": "Python",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-07T22:26:26Z",
+   "pushed_at": "2026-12-08T13:18:02Z",
    "created_at": "2026-01-07T19:58:51Z",
    "description": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
    "topics": [
@@ -221,9 +221,9 @@
    "url": "https://github.com/unclecode/crawl4ai",
    "owner": "unclecode",
    "owner_avatar": "https://avatars.githubusercontent.com/u/12494079?v=4",
-   "stars": 88617,
-   "forks": 9254,
-   "open_issues": 398,
+   "stars": 88650,
+   "forks": 9257,
+   "open_issues": 400,
    "language": "Python",
    "license": "Apache-2.0",
    "pushed_at": "2026-11-30T11:27:36Z",
@@ -258,14 +258,14 @@
    "url": "https://github.com/HKUDS/DeepTutor",
    "owner": "HKUDS",
    "owner_avatar": "https://avatars.githubusercontent.com/u/118165258?v=4",
-   "stars": 66184,
-   "forks": 7961,
-   "open_issues": 402,
+   "stars": 66448,
+   "forks": 7987,
+   "open_issues": 380,
    "language": "Python",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-07T21:11:05Z",
+   "pushed_at": "2026-12-08T12:48:12Z",
    "created_at": "2025-12-28T15:35:54Z",
-   "description": "DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/.",
+   "description": "DeepTutor: Lifelong Personalized Tutoring. Open-Source Docs: https://deeptutor.info; Product for everyone: https://deeptutor.studio/.",
    "topics": [
     "ai-agents",
     "ai-tutor",
@@ -288,12 +288,12 @@
    "url": "https://github.com/bojieli/ai-agent-book",
    "owner": "bojieli",
    "owner_avatar": "https://avatars.githubusercontent.com/u/1421793?v=4",
-   "stars": 60990,
-   "forks": 7197,
-   "open_issues": 16,
+   "stars": 61082,
+   "forks": 7206,
+   "open_issues": 10,
    "language": "Python",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-07T09:26:25Z",
+   "pushed_at": "2026-12-08T10:33:47Z",
    "created_at": "2025-09-09T02:41:44Z",
    "description": "《深入理解 AI Agent：设计原理与工程实践》（李博杰 著）开源主仓库：全书正文、编译版 PDF 与按章配套代码",
    "topics": [
@@ -322,12 +322,12 @@
    "url": "https://github.com/meilisearch/meilisearch",
    "owner": "meilisearch",
    "owner_avatar": "https://avatars.githubusercontent.com/u/43250847?v=4",
-   "stars": 60158,
-   "forks": 2823,
-   "open_issues": 332,
+   "stars": 60171,
+   "forks": 2824,
+   "open_issues": 333,
    "language": "Rust",
    "license": "NOASSERTION",
-   "pushed_at": "2026-12-07T10:01:57Z",
+   "pushed_at": "2026-12-08T17:34:08Z",
    "created_at": "2018-04-23T11:45:28Z",
    "description": "A lightning-fast search engine API bringing AI-powered hybrid search to your sites and applications.",
    "topics": [
@@ -353,7 +353,7 @@
     "vectors"
    ],
    "category": "Retrieval & Search",
-   "momentum": 82,
+   "momentum": 83,
    "rank": 9
   },
   {
@@ -363,12 +363,12 @@
    "url": "https://github.com/CherryHQ/cherry-studio",
    "owner": "CherryHQ",
    "owner_avatar": "https://avatars.githubusercontent.com/u/187777663?v=4",
-   "stars": 54220,
-   "forks": 5336,
-   "open_issues": 3430,
+   "stars": 54243,
+   "forks": 5347,
+   "open_issues": 3521,
    "language": "TypeScript",
    "license": "AGPL-3.0",
-   "pushed_at": "2026-12-07T21:43:32Z",
+   "pushed_at": "2026-12-08T21:08:47Z",
    "created_at": "2024-05-24T01:56:26Z",
    "description": "Your AI workspace for models, agents, and productivity.",
    "topics": [
@@ -397,12 +397,12 @@
    "url": "https://github.com/run-llama/llama_index",
    "owner": "run-llama",
    "owner_avatar": "https://avatars.githubusercontent.com/u/130722866?v=4",
-   "stars": 53185,
-   "forks": 8753,
-   "open_issues": 1743,
+   "stars": 53196,
+   "forks": 8763,
+   "open_issues": 1760,
    "language": "Python",
    "license": "MIT",
-   "pushed_at": "2026-12-07T20:21:06Z",
+   "pushed_at": "2026-12-08T02:45:04Z",
    "created_at": "2022-11-02T04:24:54Z",
    "description": "LlamaIndex is the document processing platform for AI",
    "topics": [
@@ -428,12 +428,12 @@
    "url": "https://github.com/LibreChat-AI/LibreChat",
    "owner": "LibreChat-AI",
    "owner_avatar": "https://avatars.githubusercontent.com/u/169401942?v=4",
-   "stars": 47939,
-   "forks": 9880,
-   "open_issues": 1032,
+   "stars": 47987,
+   "forks": 9889,
+   "open_issues": 1043,
    "language": "TypeScript",
    "license": "MIT",
-   "pushed_at": "2026-12-07T22:20:11Z",
+   "pushed_at": "2026-12-08T21:07:59Z",
    "created_at": "2023-02-12T01:06:52Z",
    "description": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Scheduled Chats, Agent Channels, multimodal chat, Voice & Image Generation, and secure multi-user access. Every AI for Everyone.",
    "topics": [
@@ -469,12 +469,12 @@
    "url": "https://github.com/milvus-io/milvus",
    "owner": "milvus-io",
    "owner_avatar": "https://avatars.githubusercontent.com/u/51735404?v=4",
-   "stars": 46824,
-   "forks": 4360,
-   "open_issues": 1593,
+   "stars": 46832,
+   "forks": 4362,
+   "open_issues": 1617,
    "language": "Go",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-07T19:34:12Z",
+   "pushed_at": "2026-12-08T17:22:14Z",
    "created_at": "2019-09-16T06:43:43Z",
    "description": "Milvus is a high-performance, cloud-native vector database built for scalable vector ANN search",
    "topics": [
@@ -508,12 +508,12 @@
    "url": "https://github.com/langchain-ai/langgraph",
    "owner": "langchain-ai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/126733545?v=4",
-   "stars": 45964,
-   "forks": 7974,
-   "open_issues": 540,
+   "stars": 46004,
+   "forks": 7984,
+   "open_issues": 532,
    "language": "Python",
    "license": "MIT",
-   "pushed_at": "2026-12-07T22:03:01Z",
+   "pushed_at": "2026-12-08T20:46:34Z",
    "created_at": "2023-08-09T18:33:12Z",
    "description": "Build resilient agents.",
    "topics": [
@@ -547,12 +547,12 @@
    "url": "https://github.com/HKUDS/LightRAG",
    "owner": "HKUDS",
    "owner_avatar": "https://avatars.githubusercontent.com/u/118165258?v=4",
-   "stars": 41062,
-   "forks": 5875,
-   "open_issues": 234,
+   "stars": 41075,
+   "forks": 5880,
+   "open_issues": 226,
    "language": "Python",
    "license": "MIT",
-   "pushed_at": "2026-12-07T16:53:33Z",
+   "pushed_at": "2026-12-08T20:16:54Z",
    "created_at": "2024-10-02T11:57:54Z",
    "description": "[EMNLP2025] LightRAG: Simple and Fast Retrieval-Augmented Generation",
    "topics": [
@@ -579,12 +579,12 @@
    "url": "https://github.com/VectifyAI/PageIndex",
    "owner": "VectifyAI",
    "owner_avatar": "https://avatars.githubusercontent.com/u/133959746?v=4",
-   "stars": 40913,
-   "forks": 3514,
-   "open_issues": 192,
+   "stars": 40930,
+   "forks": 3515,
+   "open_issues": 191,
    "language": "Python",
    "license": "MIT",
-   "pushed_at": "2026-12-07T14:50:36Z",
+   "pushed_at": "2026-12-08T12:25:28Z",
    "created_at": "2025-04-01T10:53:54Z",
    "description": "📑 PageIndex: Document Index for Vectorless, Reasoning-based RAG",
    "topics": [
@@ -606,18 +606,52 @@
    "rank": 16
   },
   {
+   "name": "book-to-skill",
+   "full_name": "virgiliojr94/book-to-skill",
+   "slug": "virgiliojr94-book-to-skill",
+   "url": "https://github.com/virgiliojr94/book-to-skill",
+   "owner": "virgiliojr94",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/23645449?v=4",
+   "stars": 40013,
+   "forks": 4293,
+   "open_issues": 26,
+   "language": "Python",
+   "license": "MIT",
+   "pushed_at": "2026-12-08T16:45:14Z",
+   "created_at": "2026-05-01T02:09:39Z",
+   "description": "Turn books and documents into structured, on-demand Agent Skills — ready to study, reference, and apply knowledge across AI agents.",
+   "topics": [
+    "agent-skills",
+    "ai-agents",
+    "book-to-skill",
+    "context-engineering",
+    "document-processing",
+    "edtech",
+    "knowledge-base",
+    "knowledge-management",
+    "llm",
+    "pdf-to-markdown",
+    "rag",
+    "self-study",
+    "study-tools"
+   ],
+   "category": "Ingestion & Parsing",
+   "momentum": 81,
+   "rank": 17
+  },
+  {
    "name": "quivr",
    "full_name": "The-Vibe-Company/quivr",
    "slug": "the-vibe-company-quivr",
    "url": "https://github.com/The-Vibe-Company/quivr",
    "owner": "The-Vibe-Company",
    "owner_avatar": "https://avatars.githubusercontent.com/u/252322352?v=4",
-   "stars": 39675,
-   "forks": 3723,
-   "open_issues": 23,
+   "stars": 39678,
+   "forks": 3722,
+   "open_issues": 22,
    "language": "Go",
    "license": "MIT",
-   "pushed_at": "2026-12-07T22:28:57Z",
+   "pushed_at": "2026-12-08T12:39:46Z",
    "created_at": "2023-05-12T23:53:30Z",
    "description": "An open-source engine that turns continuous content streams into search and monitoring. Durable ingestion, hybrid search, alerts, and plugins for formats, models and business rules.",
    "topics": [
@@ -644,40 +678,6 @@
    ],
    "category": "Ingestion & Parsing",
    "momentum": 81,
-   "rank": 17
-  },
-  {
-   "name": "book-to-skill",
-   "full_name": "virgiliojr94/book-to-skill",
-   "slug": "virgiliojr94-book-to-skill",
-   "url": "https://github.com/virgiliojr94/book-to-skill",
-   "owner": "virgiliojr94",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/23645449?v=4",
-   "stars": 39927,
-   "forks": 4284,
-   "open_issues": 28,
-   "language": "Python",
-   "license": "MIT",
-   "pushed_at": "2026-12-06T21:21:54Z",
-   "created_at": "2026-05-01T02:09:39Z",
-   "description": "Turn books and documents into structured, on-demand Agent Skills — ready to study, reference, and apply knowledge across AI agents.",
-   "topics": [
-    "agent-skills",
-    "ai-agents",
-    "book-to-skill",
-    "context-engineering",
-    "document-processing",
-    "edtech",
-    "knowledge-base",
-    "knowledge-management",
-    "llm",
-    "pdf-to-markdown",
-    "rag",
-    "self-study",
-    "study-tools"
-   ],
-   "category": "Ingestion & Parsing",
-   "momentum": 80,
    "rank": 18
   },
   {
@@ -687,12 +687,12 @@
    "url": "https://github.com/Tencent/WeKnora",
    "owner": "Tencent",
    "owner_avatar": "https://avatars.githubusercontent.com/u/18461506?v=4",
-   "stars": 39058,
-   "forks": 5540,
-   "open_issues": 1448,
+   "stars": 39128,
+   "forks": 5555,
+   "open_issues": 1491,
    "language": "Go",
    "license": "NOASSERTION",
-   "pushed_at": "2026-12-07T09:15:46Z",
+   "pushed_at": "2026-12-08T08:44:06Z",
    "created_at": "2025-07-22T08:01:23Z",
    "description": "Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.",
    "topics": [
@@ -728,9 +728,9 @@
    "url": "https://github.com/microsoft/graphrag",
    "owner": "microsoft",
    "owner_avatar": "https://avatars.githubusercontent.com/u/6154722?v=4",
-   "stars": 36953,
-   "forks": 3919,
-   "open_issues": 72,
+   "stars": 36970,
+   "forks": 3921,
+   "open_issues": 74,
    "language": "Python",
    "license": "MIT",
    "pushed_at": "2026-12-07T07:49:32Z",
@@ -756,12 +756,12 @@
    "url": "https://github.com/qdrant/qdrant",
    "owner": "qdrant",
    "owner_avatar": "https://avatars.githubusercontent.com/u/73504361?v=4",
-   "stars": 35918,
-   "forks": 2890,
-   "open_issues": 933,
+   "stars": 35935,
+   "forks": 2895,
+   "open_issues": 924,
    "language": "Rust",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-07T17:53:41Z",
+   "pushed_at": "2026-12-08T18:25:33Z",
    "created_at": "2020-05-30T21:37:01Z",
    "description": "Qdrant - High-performance, massive-scale Vector Database and Vector Search Engine for the next generation of AI. Also available in the cloud https://cloud.qdrant.io/",
    "topics": [
@@ -797,12 +797,12 @@
    "url": "https://github.com/topoteretes/cognee",
    "owner": "topoteretes",
    "owner_avatar": "https://avatars.githubusercontent.com/u/125468716?v=4",
-   "stars": 33888,
-   "forks": 3608,
-   "open_issues": 1168,
+   "stars": 33894,
+   "forks": 3609,
+   "open_issues": 1169,
    "language": "Python",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-07T22:28:48Z",
+   "pushed_at": "2026-12-08T19:25:30Z",
    "created_at": "2023-08-16T16:16:33Z",
    "description": "Cognee is the open-source AI memory platform for agents. Give your AI agents persistent long-term memory with small models for free",
    "topics": [
@@ -837,12 +837,12 @@
    "url": "https://github.com/onyx-dot-app/onyx",
    "owner": "onyx-dot-app",
    "owner_avatar": "https://avatars.githubusercontent.com/u/131946000?v=4",
-   "stars": 33710,
-   "forks": 4802,
-   "open_issues": 680,
+   "stars": 33722,
+   "forks": 4803,
+   "open_issues": 681,
    "language": "Python",
    "license": "NOASSERTION",
-   "pushed_at": "2026-12-07T22:30:26Z",
+   "pushed_at": "2026-12-08T21:08:04Z",
    "created_at": "2023-04-27T06:04:01Z",
    "description": "Open Source AI Platform - AI Chat with advanced features that works with every LLM",
    "topics": [
@@ -872,12 +872,12 @@
    "url": "https://github.com/getzep/graphiti",
    "owner": "getzep",
    "owner_avatar": "https://avatars.githubusercontent.com/u/132832125?v=4",
-   "stars": 33377,
-   "forks": 3455,
-   "open_issues": 588,
+   "stars": 33398,
+   "forks": 3454,
+   "open_issues": 568,
    "language": "Python",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-07T19:06:28Z",
+   "pushed_at": "2026-12-08T17:16:34Z",
    "created_at": "2024-08-08T22:08:30Z",
    "description": "Build Real-Time Knowledge Graphs for AI Agents",
    "topics": [
@@ -897,8 +897,8 @@
    "url": "https://github.com/ItzCrazyKns/Vane",
    "owner": "ItzCrazyKns",
    "owner_avatar": "https://avatars.githubusercontent.com/u/95534749?v=4",
-   "stars": 38447,
-   "forks": 4337,
+   "stars": 38454,
+   "forks": 4336,
    "open_issues": 396,
    "language": "TypeScript",
    "license": "MIT",
@@ -932,12 +932,12 @@
    "url": "https://github.com/opendataloader-project/opendataloader-pdf",
    "owner": "opendataloader-project",
    "owner_avatar": "https://avatars.githubusercontent.com/u/211280852?v=4",
-   "stars": 30395,
-   "forks": 2896,
+   "stars": 30429,
+   "forks": 2897,
    "open_issues": 24,
    "language": "Java",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-07T11:03:15Z",
+   "pushed_at": "2026-12-08T08:29:07Z",
    "created_at": "2025-05-13T05:48:02Z",
    "description": "PDF Parser for AI-ready data. Automate PDF accessibility. Open-source.",
    "topics": [
@@ -973,12 +973,12 @@
    "url": "https://github.com/deepset-ai/haystack",
    "owner": "deepset-ai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/51827949?v=4",
-   "stars": 27182,
-   "forks": 3549,
-   "open_issues": 148,
+   "stars": 27186,
+   "forks": 3555,
+   "open_issues": 145,
    "language": "Python",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-07T16:45:33Z",
+   "pushed_at": "2026-12-08T17:23:42Z",
    "created_at": "2019-11-14T09:05:28Z",
    "description": "Open-source AI orchestration framework for building context-engineered, production-ready LLM applications. Design modular pipelines and agent workflows with explicit control over retrieval, routing, memory, and generation. Built for scalable agents, RAG, multimodal applications, semantic search, and conversational systems.",
    "topics": [
@@ -1014,12 +1014,12 @@
    "url": "https://github.com/HKUDS/RAG-Anything",
    "owner": "HKUDS",
    "owner_avatar": "https://avatars.githubusercontent.com/u/118165258?v=4",
-   "stars": 25533,
-   "forks": 2988,
-   "open_issues": 81,
+   "stars": 25567,
+   "forks": 2994,
+   "open_issues": 78,
    "language": "Python",
    "license": "MIT",
-   "pushed_at": "2026-12-03T07:01:30Z",
+   "pushed_at": "2026-12-08T11:53:42Z",
    "created_at": "2025-06-06T06:47:29Z",
    "description": "\"RAG-Anything: All-in-One RAG Framework\"",
    "topics": [
@@ -1027,7 +1027,7 @@
     "retrieval-augmented-generation"
    ],
    "category": "Retrieval & Search",
-   "momentum": 78,
+   "momentum": 79,
    "rank": 28
   },
   {
@@ -1037,9 +1037,9 @@
    "url": "https://github.com/huggingface/sentence-transformers",
    "owner": "huggingface",
    "owner_avatar": "https://avatars.githubusercontent.com/u/25720743?v=4",
-   "stars": 19349,
-   "forks": 3080,
-   "open_issues": 1347,
+   "stars": 19359,
+   "forks": 3082,
+   "open_issues": 1351,
    "language": "Python",
    "license": "Apache-2.0",
    "pushed_at": "2026-12-04T15:19:19Z",
@@ -1057,12 +1057,12 @@
    "url": "https://github.com/weaviate/weaviate",
    "owner": "weaviate",
    "owner_avatar": "https://avatars.githubusercontent.com/u/37794290?v=4",
-   "stars": 16987,
-   "forks": 1443,
-   "open_issues": 924,
+   "stars": 16989,
+   "forks": 1445,
+   "open_issues": 918,
    "language": "Go",
    "license": "NOASSERTION",
-   "pushed_at": "2026-12-07T21:28:19Z",
+   "pushed_at": "2026-12-08T16:50:54Z",
    "created_at": "2016-03-30T15:03:17Z",
    "description": "Weaviate is an open-source vector database that stores both objects and vectors, allowing for the combination of vector search with structured filtering with the fault tolerance and scalability of a cloud-native database​.",
    "topics": [
@@ -1100,7 +1100,7 @@
    "owner_avatar": "https://avatars.githubusercontent.com/u/1961952?v=4",
    "stars": 16323,
    "forks": 1028,
-   "open_issues": 111,
+   "open_issues": 117,
    "language": "C++",
    "license": "Apache-2.0",
    "pushed_at": "2026-12-07T08:36:04Z",
@@ -1128,18 +1128,55 @@
    "rank": 31
   },
   {
+   "name": "LEANN",
+   "full_name": "StarTrail-org/LEANN",
+   "slug": "startrail-org-leann",
+   "url": "https://github.com/StarTrail-org/LEANN",
+   "owner": "StarTrail-org",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/288858980?v=4",
+   "stars": 13859,
+   "forks": 1300,
+   "open_issues": 59,
+   "language": "Python",
+   "license": "MIT",
+   "pushed_at": "2026-12-08T00:06:46Z",
+   "created_at": "2025-06-09T06:52:59Z",
+   "description": "[MLsys2026 Best Paper]: https://arxiv.org/abs/2506.08276. RAG on Everything with LEANN. Enjoy 97% storage savings while running a fast, accurate, and 100% private RAG application on your personal device.",
+   "topics": [
+    "ai",
+    "faiss",
+    "gpt-oss",
+    "langchain",
+    "llama-index",
+    "llm",
+    "localstorage",
+    "offline-first",
+    "ollama",
+    "privacy",
+    "python",
+    "rag",
+    "retrieval-augmented-generation",
+    "vector-database",
+    "vector-search",
+    "vectors"
+   ],
+   "category": "Retrieval & Search",
+   "momentum": 76,
+   "rank": 32
+  },
+  {
    "name": "txtai",
    "full_name": "neuml/txtai",
    "slug": "neuml-txtai",
    "url": "https://github.com/neuml/txtai",
    "owner": "neuml",
    "owner_avatar": "https://avatars.githubusercontent.com/u/59890304?v=4",
-   "stars": 13809,
-   "forks": 1120,
-   "open_issues": 24,
+   "stars": 13820,
+   "forks": 1127,
+   "open_issues": 23,
    "language": "Python",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-07T15:47:26Z",
+   "pushed_at": "2026-12-08T14:12:30Z",
    "created_at": "2020-08-09T19:14:59Z",
    "description": "💡 All-in-one AI framework for semantic search, LLM orchestration and language model workflows",
    "topics": [
@@ -1166,7 +1203,7 @@
    ],
    "category": "Embeddings",
    "momentum": 76,
-   "rank": 32
+   "rank": 33
   },
   {
    "name": "langchain4j",
@@ -1175,12 +1212,12 @@
    "url": "https://github.com/langchain4j/langchain4j",
    "owner": "langchain4j",
    "owner_avatar": "https://avatars.githubusercontent.com/u/132277850?v=4",
-   "stars": 13488,
-   "forks": 2735,
-   "open_issues": 1279,
+   "stars": 13490,
+   "forks": 2740,
+   "open_issues": 1288,
    "language": "Java",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-07T16:06:48Z",
+   "pushed_at": "2026-12-08T10:54:55Z",
    "created_at": "2023-06-20T15:30:29Z",
    "description": "LangChain4j is an idiomatic, open-source Java library for building LLM-powered applications on the JVM. It offers a unified API over popular LLM providers and vector stores, and makes implementing tool calling (including MCP support), agents and RAG easy. It integrates seamlessly with enterprise Java frameworks like Quarkus and Spring Boot.",
    "topics": [
@@ -1207,7 +1244,7 @@
    ],
    "category": "Vector Databases",
    "momentum": 76,
-   "rank": 33
+   "rank": 34
   },
   {
    "name": "Agent-S",
@@ -1216,12 +1253,12 @@
    "url": "https://github.com/simular-ai/Agent-S",
    "owner": "simular-ai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/99358647?v=4",
-   "stars": 13135,
-   "forks": 1538,
+   "stars": 13141,
+   "forks": 1540,
    "open_issues": 87,
    "language": "Python",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-07T22:06:16Z",
+   "pushed_at": "2026-12-08T21:08:22Z",
    "created_at": "2024-10-09T15:43:12Z",
    "description": "Agent S: the state-of-the-art open source computer use agents",
    "topics": [
@@ -1241,43 +1278,6 @@
    ],
    "category": "Retrieval & Search",
    "momentum": 76,
-   "rank": 34
-  },
-  {
-   "name": "LEANN",
-   "full_name": "StarTrail-org/LEANN",
-   "slug": "startrail-org-leann",
-   "url": "https://github.com/StarTrail-org/LEANN",
-   "owner": "StarTrail-org",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/288858980?v=4",
-   "stars": 13855,
-   "forks": 1299,
-   "open_issues": 63,
-   "language": "Python",
-   "license": "MIT",
-   "pushed_at": "2026-12-03T02:10:29Z",
-   "created_at": "2025-06-09T06:52:59Z",
-   "description": "[MLsys2026 Best Paper]: https://arxiv.org/abs/2506.08276. RAG on Everything with LEANN. Enjoy 97% storage savings while running a fast, accurate, and 100% private RAG application on your personal device.",
-   "topics": [
-    "ai",
-    "faiss",
-    "gpt-oss",
-    "langchain",
-    "llama-index",
-    "llm",
-    "localstorage",
-    "offline-first",
-    "ollama",
-    "privacy",
-    "python",
-    "rag",
-    "retrieval-augmented-generation",
-    "vector-database",
-    "vector-search",
-    "vectors"
-   ],
-   "category": "Retrieval & Search",
-   "momentum": 75,
    "rank": 35
   },
   {
@@ -1287,12 +1287,12 @@
    "url": "https://github.com/lancedb/lancedb",
    "owner": "lancedb",
    "owner_avatar": "https://avatars.githubusercontent.com/u/108903835?v=4",
-   "stars": 12052,
-   "forks": 1224,
-   "open_issues": 555,
+   "stars": 12061,
+   "forks": 1228,
+   "open_issues": 549,
    "language": "Rust",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-07T22:10:10Z",
+   "pushed_at": "2026-12-08T21:07:56Z",
    "created_at": "2023-02-28T01:15:17Z",
    "description": "Developer-friendly OSS embedded retrieval library for multimodal AI. Search More; Manage Less.",
    "topics": [
@@ -1316,8 +1316,8 @@
    "url": "https://github.com/patchy631/ai-engineering-hub",
    "owner": "patchy631",
    "owner_avatar": "https://avatars.githubusercontent.com/u/38653995?v=4",
-   "stars": 42317,
-   "forks": 6760,
+   "stars": 42331,
+   "forks": 6759,
    "open_issues": 147,
    "language": "Jupyter Notebook",
    "license": "MIT",
@@ -1343,12 +1343,12 @@
    "url": "https://github.com/LearningCircuit/local-deep-research",
    "owner": "LearningCircuit",
    "owner_avatar": "https://avatars.githubusercontent.com/u/185559241?v=4",
-   "stars": 9759,
-   "forks": 980,
-   "open_issues": 2606,
+   "stars": 9766,
+   "forks": 981,
+   "open_issues": 2610,
    "language": "Python",
    "license": "MIT",
-   "pushed_at": "2026-12-07T22:30:24Z",
+   "pushed_at": "2026-12-08T20:15:16Z",
    "created_at": "2025-02-09T15:41:32Z",
    "description": "~95% on SimpleQA (e.g. Qwen3.6-27B on a 3090). Supports all local and cloud LLMs (llama.cpp, Ollama, Google, ...). 10+ search engines - arXiv, PubMed, your private documents. Everything Local & Encrypted.",
    "topics": [
@@ -1385,11 +1385,11 @@
    "owner": "paradedb",
    "owner_avatar": "https://avatars.githubusercontent.com/u/124464601?v=4",
    "stars": 9594,
-   "forks": 528,
-   "open_issues": 273,
+   "forks": 531,
+   "open_issues": 272,
    "language": "Rust",
    "license": "AGPL-3.0",
-   "pushed_at": "2026-12-07T22:23:13Z",
+   "pushed_at": "2026-12-08T21:04:08Z",
    "created_at": "2023-06-30T20:21:47Z",
    "description": "One Postgres for your application data, full-text search, vector retrieval, and aggregations. Home of the pg_search extension.",
    "topics": [
@@ -1425,12 +1425,12 @@
    "url": "https://github.com/databendlabs/databend",
    "owner": "databendlabs",
    "owner_avatar": "https://avatars.githubusercontent.com/u/80994548?v=4",
-   "stars": 9521,
+   "stars": 9523,
    "forks": 903,
-   "open_issues": 458,
+   "open_issues": 487,
    "language": "Rust",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-07T21:52:06Z",
+   "pushed_at": "2026-12-08T21:04:01Z",
    "created_at": "2020-10-10T06:04:42Z",
    "description": "Data Agent Ready Warehouse : One for  Analytics, Search, AI, Python Sandbox.  — rebuilt from scratch. Unified architecture on your S3.",
    "topics": [
@@ -1460,9 +1460,9 @@
    "url": "https://github.com/WangRongsheng/awesome-LLM-resources",
    "owner": "WangRongsheng",
    "owner_avatar": "https://avatars.githubusercontent.com/u/55651568?v=4",
-   "stars": 9177,
-   "forks": 1114,
-   "open_issues": 92,
+   "stars": 9194,
+   "forks": 1115,
+   "open_issues": 96,
    "language": "",
    "license": "Apache-2.0",
    "pushed_at": "2026-12-07T14:03:47Z",
@@ -1493,12 +1493,12 @@
    "url": "https://github.com/MariaDB/server",
    "owner": "MariaDB",
    "owner_avatar": "https://avatars.githubusercontent.com/u/4739304?v=4",
-   "stars": 8732,
-   "forks": 2261,
-   "open_issues": 688,
+   "stars": 8736,
+   "forks": 2262,
+   "open_issues": 692,
    "language": "C++",
    "license": "GPL-2.0",
-   "pushed_at": "2026-12-07T17:19:59Z",
+   "pushed_at": "2026-12-08T19:41:44Z",
    "created_at": "2014-05-15T10:58:50Z",
    "description": "MariaDB server is a community developed fork of MySQL server. Started by core members of the original MySQL team, MariaDB actively works with outside developers to deliver the most featureful, stable, and sanely licensed open SQL server in the industry.",
    "topics": [
@@ -1529,7 +1529,7 @@
    "url": "https://github.com/zilliztech/claude-context",
    "owner": "zilliztech",
    "owner_avatar": "https://avatars.githubusercontent.com/u/18416694?v=4",
-   "stars": 12763,
+   "stars": 12766,
    "forks": 950,
    "open_issues": 148,
    "language": "TypeScript",
@@ -1564,15 +1564,88 @@
    "rank": 43
   },
   {
+   "name": "vespa",
+   "full_name": "vespa-engine/vespa",
+   "slug": "vespa-engine-vespa",
+   "url": "https://github.com/vespa-engine/vespa",
+   "owner": "vespa-engine",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/29299694?v=4",
+   "stars": 7212,
+   "forks": 756,
+   "open_issues": 291,
+   "language": "Java",
+   "license": "Apache-2.0",
+   "pushed_at": "2026-12-08T20:20:05Z",
+   "created_at": "2016-06-03T20:54:20Z",
+   "description": "The AI search platform",
+   "topics": [
+    "ai",
+    "big-data",
+    "java",
+    "machine-learning",
+    "rag",
+    "search",
+    "search-engine",
+    "server",
+    "serving-recommendation",
+    "tensor",
+    "vector",
+    "vector-database",
+    "vector-search",
+    "vespa"
+   ],
+   "category": "RAG Frameworks",
+   "momentum": 73,
+   "rank": 44
+  },
+  {
+   "name": "AutoRAG",
+   "full_name": "Marker-Inc-Korea/AutoRAG",
+   "slug": "marker-inc-korea-autorag",
+   "url": "https://github.com/Marker-Inc-Korea/AutoRAG",
+   "owner": "Marker-Inc-Korea",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/74290595?v=4",
+   "stars": 6894,
+   "forks": 580,
+   "open_issues": 106,
+   "language": "TypeScript",
+   "license": "Apache-2.0",
+   "pushed_at": "2026-12-08T18:20:33Z",
+   "created_at": "2024-01-10T12:25:00Z",
+   "description": "Your Personal Librarian Agent. Ask anything on your computer, organize files, remember important info and files.",
+   "topics": [
+    "agentic-rag",
+    "ai-agents",
+    "document-parser",
+    "embeddings",
+    "hybrid-search",
+    "knowledge-base",
+    "librarian",
+    "llm",
+    "local-first",
+    "mcp",
+    "mcp-server",
+    "memory",
+    "open-source",
+    "rag",
+    "retrieval-augmented-generation",
+    "second-brain",
+    "semantic-search"
+   ],
+   "category": "Embeddings",
+   "momentum": 73,
+   "rank": 45
+  },
+  {
    "name": "oceanbase",
    "full_name": "oceanbase/oceanbase",
    "slug": "oceanbase-oceanbase",
    "url": "https://github.com/oceanbase/oceanbase",
    "owner": "oceanbase",
    "owner_avatar": "https://avatars.githubusercontent.com/u/82347605?v=4",
-   "stars": 10467,
-   "forks": 1939,
-   "open_issues": 617,
+   "stars": 10469,
+   "forks": 1940,
+   "open_issues": 616,
    "language": "C++",
    "license": "Apache-2.0",
    "pushed_at": "2026-11-27T01:01:07Z",
@@ -1601,43 +1674,8 @@
     "vectors"
    ],
    "category": "RAG Frameworks",
-   "momentum": 73,
-   "rank": 44
-  },
-  {
-   "name": "vespa",
-   "full_name": "vespa-engine/vespa",
-   "slug": "vespa-engine-vespa",
-   "url": "https://github.com/vespa-engine/vespa",
-   "owner": "vespa-engine",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/29299694?v=4",
-   "stars": 7211,
-   "forks": 756,
-   "open_issues": 300,
-   "language": "Java",
-   "license": "Apache-2.0",
-   "pushed_at": "2026-12-07T20:26:53Z",
-   "created_at": "2016-06-03T20:54:20Z",
-   "description": "The AI search platform",
-   "topics": [
-    "ai",
-    "big-data",
-    "java",
-    "machine-learning",
-    "rag",
-    "search",
-    "search-engine",
-    "server",
-    "serving-recommendation",
-    "tensor",
-    "vector",
-    "vector-database",
-    "vector-search",
-    "vespa"
-   ],
-   "category": "RAG Frameworks",
-   "momentum": 73,
-   "rank": 45
+   "momentum": 72,
+   "rank": 46
   },
   {
    "name": "azure-search-openai-demo",
@@ -1666,44 +1704,6 @@
    ],
    "category": "Retrieval & Search",
    "momentum": 72,
-   "rank": 46
-  },
-  {
-   "name": "AutoRAG",
-   "full_name": "Marker-Inc-Korea/AutoRAG",
-   "slug": "marker-inc-korea-autorag",
-   "url": "https://github.com/Marker-Inc-Korea/AutoRAG",
-   "owner": "Marker-Inc-Korea",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/74290595?v=4",
-   "stars": 6793,
-   "forks": 574,
-   "open_issues": 108,
-   "language": "TypeScript",
-   "license": "Apache-2.0",
-   "pushed_at": "2026-12-07T15:32:25Z",
-   "created_at": "2024-01-10T12:25:00Z",
-   "description": "Your Personal Librarian Agent. Ask anything on your computer, organize files, remember important info and files.",
-   "topics": [
-    "agentic-rag",
-    "ai-agents",
-    "document-parser",
-    "embeddings",
-    "hybrid-search",
-    "knowledge-base",
-    "librarian",
-    "llm",
-    "local-first",
-    "mcp",
-    "mcp-server",
-    "memory",
-    "open-source",
-    "rag",
-    "retrieval-augmented-generation",
-    "second-brain",
-    "semantic-search"
-   ],
-   "category": "Embeddings",
-   "momentum": 72,
    "rank": 47
   },
   {
@@ -1713,12 +1713,12 @@
    "url": "https://github.com/genkit-ai/genkit",
    "owner": "genkit-ai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/166032008?v=4",
-   "stars": 6711,
+   "stars": 6714,
    "forks": 910,
-   "open_issues": 597,
-   "language": "TypeScript",
+   "open_issues": 569,
+   "language": "Go",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-07T22:22:41Z",
+   "pushed_at": "2026-12-08T21:04:55Z",
    "created_at": "2024-04-29T22:04:42Z",
    "description": "Open-source framework for building agentic apps in JavaScript, Go, Dart, and Python, built and used in production by Google",
    "topics": [
@@ -1742,12 +1742,12 @@
    "url": "https://github.com/HelixDB/helix-db",
    "owner": "HelixDB",
    "owner_avatar": "https://avatars.githubusercontent.com/u/189895202?v=4",
-   "stars": 6346,
-   "forks": 404,
-   "open_issues": 21,
+   "stars": 6348,
+   "forks": 403,
+   "open_issues": 15,
    "language": "Rust",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-07T19:30:29Z",
+   "pushed_at": "2026-12-08T17:14:22Z",
    "created_at": "2024-11-23T11:02:14Z",
    "description": "HelixDB is an OLTP graph database with native vector and full-text search built in Rust on Object Storage.",
    "topics": [
@@ -1779,8 +1779,8 @@
    "owner": "KevinMusgrave",
    "owner_avatar": "https://avatars.githubusercontent.com/u/2314891?v=4",
    "stars": 6344,
-   "forks": 667,
-   "open_issues": 1,
+   "forks": 669,
+   "open_issues": 2,
    "language": "Python",
    "license": "MIT",
    "pushed_at": "2026-12-04T22:37:57Z",
@@ -1809,12 +1809,12 @@
    "url": "https://github.com/RediSearch/RediSearch",
    "owner": "RediSearch",
    "owner_avatar": "https://avatars.githubusercontent.com/u/46899501?v=4",
-   "stars": 6246,
+   "stars": 6247,
    "forks": 606,
-   "open_issues": 836,
+   "open_issues": 838,
    "language": "Rust",
    "license": "NOASSERTION",
-   "pushed_at": "2026-12-07T17:30:56Z",
+   "pushed_at": "2026-12-08T17:56:33Z",
    "created_at": "2016-05-05T13:25:43Z",
    "description": "A query and indexing engine for Redis, providing secondary indexing, full-text search, vector similarity search and aggregations.",
    "topics": [
@@ -1841,10 +1841,10 @@
    "owner_avatar": "https://avatars.githubusercontent.com/u/47359?v=4",
    "stars": 6181,
    "forks": 1539,
-   "open_issues": 1247,
+   "open_issues": 1218,
    "language": "Java",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-07T22:23:39Z",
+   "pushed_at": "2026-12-08T20:39:07Z",
    "created_at": "2014-05-19T23:27:48Z",
    "description": "Apache Pinot: a real-time analytics database for low-latency SQL and vector search, serving user-facing and agent-facing applications",
    "topics": [
@@ -1871,12 +1871,12 @@
    "url": "https://github.com/vitali87/code-graph-rag",
    "owner": "vitali87",
    "owner_avatar": "https://avatars.githubusercontent.com/u/22404335?v=4",
-   "stars": 5471,
+   "stars": 5472,
    "forks": 744,
-   "open_issues": 309,
+   "open_issues": 287,
    "language": "Python",
    "license": "MIT",
-   "pushed_at": "2026-12-07T18:28:59Z",
+   "pushed_at": "2026-12-08T19:03:17Z",
    "created_at": "2025-06-16T14:31:57Z",
    "description": "The ultimate RAG for your monorepo. Query, understand, and edit multi-language codebases with the power of AI and knowledge graphs",
    "topics": [
@@ -1946,12 +1946,12 @@
    "url": "https://github.com/infiniflow/infinity",
    "owner": "infiniflow",
    "owner_avatar": "https://avatars.githubusercontent.com/u/69962740?v=4",
-   "stars": 4787,
-   "forks": 464,
-   "open_issues": 30,
+   "stars": 4790,
+   "forks": 465,
+   "open_issues": 24,
    "language": "C++",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-07T13:33:52Z",
+   "pushed_at": "2026-12-08T13:32:54Z",
    "created_at": "2022-07-18T13:52:38Z",
    "description": "The AI-native database built for LLM applications, providing incredibly fast hybrid search of dense vector, sparse vector, tensor (multi-vector), and full-text.",
    "topics": [
@@ -1986,12 +1986,12 @@
    "url": "https://github.com/langflow-ai/openrag",
    "owner": "langflow-ai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/85702467?v=4",
-   "stars": 4709,
-   "forks": 523,
-   "open_issues": 353,
+   "stars": 4713,
+   "forks": 524,
+   "open_issues": 354,
    "language": "Python",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-07T22:16:03Z",
+   "pushed_at": "2026-12-08T20:51:05Z",
    "created_at": "2025-07-11T16:19:14Z",
    "description": "OpenRAG is a comprehensive, single package Retrieval-Augmented Generation platform built on Langflow, Docling, and Opensearch.",
    "topics": [],
@@ -2006,12 +2006,12 @@
    "url": "https://github.com/CaviraOSS/LongMemory",
    "owner": "CaviraOSS",
    "owner_avatar": "https://avatars.githubusercontent.com/u/214697751?v=4",
-   "stars": 4616,
+   "stars": 4618,
    "forks": 517,
    "open_issues": 8,
    "language": "TypeScript",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-07T15:50:27Z",
+   "pushed_at": "2026-12-08T09:02:00Z",
    "created_at": "2025-10-19T16:12:49Z",
    "description": "Local persistent memory store for LLM applications including claude desktop, github copilot, codex, antigravity, etc.",
    "topics": [
@@ -2049,10 +2049,10 @@
    "owner_avatar": "https://avatars.githubusercontent.com/u/4048232?v=4",
    "stars": 4460,
    "forks": 630,
-   "open_issues": 342,
+   "open_issues": 348,
    "language": "Java",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-07T22:04:00Z",
+   "pushed_at": "2026-12-08T21:05:40Z",
    "created_at": "2013-04-10T09:17:16Z",
    "description": "CrateDB is a distributed and scalable SQL database for storing and analyzing massive amounts of data in near real-time, even with complex queries. It is PostgreSQL-compatible, and based on Lucene.",
    "topics": [
@@ -2088,7 +2088,7 @@
    "url": "https://github.com/brianpetro/obsidian-smart-connections",
    "owner": "brianpetro",
    "owner_avatar": "https://avatars.githubusercontent.com/u/1886014?v=4",
-   "stars": 5597,
+   "stars": 5596,
    "forks": 348,
    "open_issues": 498,
    "language": "JavaScript",
@@ -2119,12 +2119,12 @@
    "url": "https://github.com/Ontos-AI/knowhere",
    "owner": "Ontos-AI",
    "owner_avatar": "https://avatars.githubusercontent.com/u/244261442?v=4",
-   "stars": 4278,
-   "forks": 341,
-   "open_issues": 53,
+   "stars": 4294,
+   "forks": 343,
+   "open_issues": 56,
    "language": "Python",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-06T13:54:58Z",
+   "pushed_at": "2026-12-08T09:55:06Z",
    "created_at": "2026-04-30T03:13:10Z",
    "description": "Knowhere extracts, parses, and outputs structured chunks ready for AI Agents and RAG.",
    "topics": [
@@ -2151,7 +2151,7 @@
    "url": "https://github.com/NVIDIA/GenerativeAIExamples",
    "owner": "NVIDIA",
    "owner_avatar": "https://avatars.githubusercontent.com/u/1728152?v=4",
-   "stars": 4253,
+   "stars": 4254,
    "forks": 1112,
    "open_issues": 93,
    "language": "Jupyter Notebook",
@@ -2182,7 +2182,7 @@
    "url": "https://github.com/langroid/langroid",
    "owner": "langroid",
    "owner_avatar": "https://avatars.githubusercontent.com/u/130325191?v=4",
-   "stars": 4156,
+   "stars": 4157,
    "forks": 442,
    "open_issues": 52,
    "language": "Python",
@@ -2215,18 +2215,43 @@
    "rank": 62
   },
   {
+   "name": "FlashRAG",
+   "full_name": "RUC-NLPIR/FlashRAG",
+   "slug": "ruc-nlpir-flashrag",
+   "url": "https://github.com/RUC-NLPIR/FlashRAG",
+   "owner": "RUC-NLPIR",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/139615285?v=4",
+   "stars": 3628,
+   "forks": 335,
+   "open_issues": 35,
+   "language": "Python",
+   "license": "MIT",
+   "pushed_at": "2026-12-08T07:49:41Z",
+   "created_at": "2024-03-14T01:40:33Z",
+   "description": "⚡FlashRAG: A Python Toolkit for Efficient RAG Research (WWW2025 Resource)",
+   "topics": [
+    "benchmark",
+    "datasets",
+    "large-language-models",
+    "retrieval-augmented-generation"
+   ],
+   "category": "Retrieval & Search",
+   "momentum": 70,
+   "rank": 63
+  },
+  {
    "name": "sie",
    "full_name": "superlinked/sie",
    "slug": "superlinked-sie",
    "url": "https://github.com/superlinked/sie",
    "owner": "superlinked",
    "owner_avatar": "https://avatars.githubusercontent.com/u/94243920?v=4",
-   "stars": 3586,
+   "stars": 3590,
    "forks": 358,
-   "open_issues": 20,
+   "open_issues": 25,
    "language": "Python",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-07T22:18:06Z",
+   "pushed_at": "2026-12-08T21:09:54Z",
    "created_at": "2023-11-07T10:45:53Z",
    "description": "Open-source inference server and production cluster for all the models your agent needs.",
    "topics": [
@@ -2253,7 +2278,7 @@
    ],
    "category": "Reranking",
    "momentum": 70,
-   "rank": 63
+   "rank": 64
   },
   {
    "name": "Scrapegraph-ai",
@@ -2262,7 +2287,7 @@
    "url": "https://github.com/ScrapeGraphAI/Scrapegraph-ai",
    "owner": "ScrapeGraphAI",
    "owner_avatar": "https://avatars.githubusercontent.com/u/171017415?v=4",
-   "stars": 33098,
+   "stars": 33104,
    "forks": 3388,
    "open_issues": 39,
    "language": "Python",
@@ -2294,32 +2319,6 @@
    ],
    "category": "Ingestion & Parsing",
    "momentum": 69,
-   "rank": 64
-  },
-  {
-   "name": "ruoyi-ai",
-   "full_name": "ageerle/ruoyi-ai",
-   "slug": "ageerle-ruoyi-ai",
-   "url": "https://github.com/ageerle/ruoyi-ai",
-   "owner": "ageerle",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/32251822?v=4",
-   "stars": 5854,
-   "forks": 1439,
-   "open_issues": 12,
-   "language": "Java",
-   "license": "MIT",
-   "pushed_at": "2026-11-19T10:18:52Z",
-   "created_at": "2024-01-16T04:16:41Z",
-   "description": "Enterprise-grade AI agent framework with multi-provider LLM management, secure knowledge bases and high-precision RAG, visual workflow orchestration, and multi-agent coordination.",
-   "topics": [
-    "agent",
-    "ai",
-    "knowledge",
-    "mcp",
-    "rag"
-   ],
-   "category": "RAG Frameworks",
-   "momentum": 69,
    "rank": 65
   },
   {
@@ -2329,7 +2328,7 @@
    "url": "https://github.com/CortexReach/memory-lancedb-pro",
    "owner": "CortexReach",
    "owner_avatar": "https://avatars.githubusercontent.com/u/266910790?v=4",
-   "stars": 4443,
+   "stars": 4442,
    "forks": 721,
    "open_issues": 46,
    "language": "JavaScript",
@@ -2399,10 +2398,10 @@
    "owner_avatar": "https://avatars.githubusercontent.com/u/73504361?v=4",
    "stars": 3329,
    "forks": 333,
-   "open_issues": 142,
+   "open_issues": 147,
    "language": "Python",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-07T20:43:08Z",
+   "pushed_at": "2026-12-08T11:46:15Z",
    "created_at": "2023-07-14T04:59:33Z",
    "description": "Fast, Accurate, Lightweight Python library to make State of the Art Embedding",
    "topics": [
@@ -2426,10 +2425,10 @@
    "owner_avatar": "https://avatars.githubusercontent.com/u/82347605?v=4",
    "stars": 3270,
    "forks": 1357,
-   "open_issues": 679,
+   "open_issues": 661,
    "language": "C++",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-07T18:09:15Z",
+   "pushed_at": "2026-12-08T17:13:55Z",
    "created_at": "2025-10-21T11:31:11Z",
    "description": "The AI-Native Search Database. Best for agent storage, it unifies vector, text, structured, and semi-structured data into a single engine. This all-in-one database makes agents smarter, easier to run, and more stable.",
    "topics": [
@@ -2461,10 +2460,10 @@
    "owner_avatar": "https://avatars.githubusercontent.com/u/125765320?v=4",
    "stars": 3045,
    "forks": 291,
-   "open_issues": 7,
+   "open_issues": 6,
    "language": "Python",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-07T21:39:08Z",
+   "pushed_at": "2026-12-08T19:17:50Z",
    "created_at": "2022-04-08T01:08:58Z",
    "description": "AI Search & RAG Without Moving Your Data. Get instant answers from your company's knowledge across 100+ apps while keeping data secure. Deploy in minutes, not months.",
    "topics": [
@@ -2495,9 +2494,9 @@
    "url": "https://github.com/FlagOpen/FlagEmbedding",
    "owner": "FlagOpen",
    "owner_avatar": "https://avatars.githubusercontent.com/u/114467038?v=4",
-   "stars": 12392,
-   "forks": 962,
-   "open_issues": 958,
+   "stars": 12399,
+   "forks": 963,
+   "open_issues": 962,
    "language": "Python",
    "license": "MIT",
    "pushed_at": "2026-10-27T09:50:16Z",
@@ -2516,13 +2515,39 @@
    "rank": 71
   },
   {
+   "name": "ruoyi-ai",
+   "full_name": "ageerle/ruoyi-ai",
+   "slug": "ageerle-ruoyi-ai",
+   "url": "https://github.com/ageerle/ruoyi-ai",
+   "owner": "ageerle",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/32251822?v=4",
+   "stars": 5856,
+   "forks": 1440,
+   "open_issues": 12,
+   "language": "Java",
+   "license": "MIT",
+   "pushed_at": "2026-11-19T10:18:52Z",
+   "created_at": "2024-01-16T04:16:41Z",
+   "description": "Enterprise-grade AI agent framework with multi-provider LLM management, secure knowledge bases and high-precision RAG, visual workflow orchestration, and multi-agent coordination.",
+   "topics": [
+    "agent",
+    "ai",
+    "knowledge",
+    "mcp",
+    "rag"
+   ],
+   "category": "RAG Frameworks",
+   "momentum": 68,
+   "rank": 72
+  },
+  {
    "name": "sentrysearch",
    "full_name": "ssrajadh/sentrysearch",
    "slug": "ssrajadh-sentrysearch",
    "url": "https://github.com/ssrajadh/sentrysearch",
    "owner": "ssrajadh",
    "owner_avatar": "https://avatars.githubusercontent.com/u/146392758?v=4",
-   "stars": 4610,
+   "stars": 4611,
    "forks": 443,
    "open_issues": 1,
    "language": "Python",
@@ -2545,31 +2570,6 @@
     "video"
    ],
    "category": "Vector Databases",
-   "momentum": 68,
-   "rank": 72
-  },
-  {
-   "name": "FlashRAG",
-   "full_name": "RUC-NLPIR/FlashRAG",
-   "slug": "ruc-nlpir-flashrag",
-   "url": "https://github.com/RUC-NLPIR/FlashRAG",
-   "owner": "RUC-NLPIR",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/139615285?v=4",
-   "stars": 3628,
-   "forks": 334,
-   "open_issues": 37,
-   "language": "Python",
-   "license": "MIT",
-   "pushed_at": "2026-11-27T05:50:23Z",
-   "created_at": "2024-03-14T01:40:33Z",
-   "description": "⚡FlashRAG: A Python Toolkit for Efficient RAG Research (WWW2025 Resource)",
-   "topics": [
-    "benchmark",
-    "datasets",
-    "large-language-models",
-    "retrieval-augmented-generation"
-   ],
-   "category": "Retrieval & Search",
    "momentum": 68,
    "rank": 73
   },
@@ -2613,8 +2613,8 @@
    "url": "https://github.com/truefoundry/cognita",
    "owner": "truefoundry",
    "owner_avatar": "https://avatars.githubusercontent.com/u/93512441?v=4",
-   "stars": 4409,
-   "forks": 396,
+   "stars": 4410,
+   "forks": 397,
    "open_issues": 22,
    "language": "Python",
    "license": "Apache-2.0",
@@ -2652,7 +2652,7 @@
    "url": "https://github.com/mongodb-developer/GenAI-Showcase",
    "owner": "mongodb-developer",
    "owner_avatar": "https://avatars.githubusercontent.com/u/45798453?v=4",
-   "stars": 4264,
+   "stars": 4265,
    "forks": 743,
    "open_issues": 19,
    "language": "Jupyter Notebook",
@@ -2676,47 +2676,6 @@
    "rank": 76
   },
   {
-   "name": "generative-ai",
-   "full_name": "genieincodebottle/generative-ai",
-   "slug": "genieincodebottle-generative-ai",
-   "url": "https://github.com/genieincodebottle/generative-ai",
-   "owner": "genieincodebottle",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/155415029?v=4",
-   "stars": 2686,
-   "forks": 651,
-   "open_issues": 1,
-   "language": "Jupyter Notebook",
-   "license": "MIT",
-   "pushed_at": "2026-11-28T09:03:32Z",
-   "created_at": "2024-01-09T11:10:20Z",
-   "description": "Comprehensive resources on Generative AI, including a detailed roadmap, projects, use cases, interview preparation, and coding preparation.",
-   "topics": [
-    "agentic-ai",
-    "agentic-framework",
-    "claude",
-    "gemini",
-    "genai",
-    "genai-usecase",
-    "generative-ai",
-    "interview-questions",
-    "langchain",
-    "langgraph",
-    "large-language-model",
-    "llm-agent",
-    "llm-evaluation",
-    "mcp",
-    "model-context-protocol",
-    "multimodal",
-    "n8n",
-    "n8n-workflow",
-    "openai-api",
-    "retrieval-augmented-generation"
-   ],
-   "category": "Retrieval & Search",
-   "momentum": 67,
-   "rank": 77
-  },
-  {
    "name": "matrixone",
    "full_name": "matrixorigin/matrixone",
    "slug": "matrixorigin-matrixone",
@@ -2725,10 +2684,10 @@
    "owner_avatar": "https://avatars.githubusercontent.com/u/76932962?v=4",
    "stars": 2070,
    "forks": 345,
-   "open_issues": 1089,
+   "open_issues": 1099,
    "language": "Go",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-07T22:29:50Z",
+   "pushed_at": "2026-12-08T18:30:10Z",
    "created_at": "2021-02-18T09:07:17Z",
    "description": "AI-native HTAP database with Git-for-Data and built-in vector search, serving as the data and memory backbone for intelligent agents and applications.",
    "topics": [
@@ -2752,71 +2711,7 @@
    ],
    "category": "RAG Frameworks",
    "momentum": 67,
-   "rank": 78
-  },
-  {
-   "name": "opencode-mem",
-   "full_name": "tickernelz/opencode-mem",
-   "slug": "tickernelz-opencode-mem",
-   "url": "https://github.com/tickernelz/opencode-mem",
-   "owner": "tickernelz",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/10543415?v=4",
-   "stars": 1924,
-   "forks": 205,
-   "open_issues": 5,
-   "language": "TypeScript",
-   "license": "MIT",
-   "pushed_at": "2026-12-07T11:17:33Z",
-   "created_at": "2026-01-10T08:13:56Z",
-   "description": "OpenCode plugin that gives coding agents persistent memory using local vector database",
-   "topics": [
-    "ai",
-    "libsql",
-    "memory",
-    "opencode",
-    "opencode-plugin",
-    "turso",
-    "vector-database"
-   ],
-   "category": "Vector Databases",
-   "momentum": 67,
-   "rank": 79
-  },
-  {
-   "name": "orama",
-   "full_name": "oramasearch/orama",
-   "slug": "oramasearch-orama",
-   "url": "https://github.com/oramasearch/orama",
-   "owner": "oramasearch",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/123180461?v=4",
-   "stars": 10634,
-   "forks": 409,
-   "open_issues": 40,
-   "language": "TypeScript",
-   "license": "NOASSERTION",
-   "pushed_at": "2026-10-18T16:53:33Z",
-   "created_at": "2022-05-10T12:01:50Z",
-   "description": "🌌  A complete search engine and RAG pipeline in your browser, server or edge network with support for full-text, vector, and hybrid search in less than 2kb.",
-   "topics": [
-    "algiorithm",
-    "data-structures",
-    "full-text",
-    "javascript",
-    "node",
-    "search",
-    "search-algorithm",
-    "search-engine",
-    "typescript",
-    "typo-tolerance",
-    "vector",
-    "vector-database",
-    "vector-database-embedding",
-    "vector-search",
-    "vector-search-engine"
-   ],
-   "category": "Embeddings",
-   "momentum": 66,
-   "rank": 80
+   "rank": 77
   },
   {
    "name": "agentic-rag-for-dummies",
@@ -2825,7 +2720,7 @@
    "url": "https://github.com/GiovanniPasq/agentic-rag-for-dummies",
    "owner": "GiovanniPasq",
    "owner_avatar": "https://avatars.githubusercontent.com/u/33225259?v=4",
-   "stars": 4419,
+   "stars": 4417,
    "forks": 584,
    "open_issues": 0,
    "language": "Jupyter Notebook",
@@ -2854,9 +2749,9 @@
     "retrieval-augmented-generation",
     "retrieval-augmented-generation-rag"
    ],
-   "category": "Vector Databases",
+   "category": "Graph RAG",
    "momentum": 66,
-   "rank": 81
+   "rank": 78
   },
   {
    "name": "document.ai",
@@ -2891,7 +2786,76 @@
    ],
    "category": "Ingestion & Parsing",
    "momentum": 66,
-   "rank": 82
+   "rank": 79
+  },
+  {
+   "name": "generative-ai",
+   "full_name": "genieincodebottle/generative-ai",
+   "slug": "genieincodebottle-generative-ai",
+   "url": "https://github.com/genieincodebottle/generative-ai",
+   "owner": "genieincodebottle",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/155415029?v=4",
+   "stars": 2687,
+   "forks": 652,
+   "open_issues": 1,
+   "language": "Jupyter Notebook",
+   "license": "MIT",
+   "pushed_at": "2026-11-28T09:03:32Z",
+   "created_at": "2024-01-09T11:10:20Z",
+   "description": "Comprehensive resources on Generative AI, including a detailed roadmap, projects, use cases, interview preparation, and coding preparation.",
+   "topics": [
+    "agentic-ai",
+    "agentic-framework",
+    "claude",
+    "gemini",
+    "genai",
+    "genai-usecase",
+    "generative-ai",
+    "interview-questions",
+    "langchain",
+    "langgraph",
+    "large-language-model",
+    "llm-agent",
+    "llm-evaluation",
+    "mcp",
+    "model-context-protocol",
+    "multimodal",
+    "n8n",
+    "n8n-workflow",
+    "openai-api",
+    "retrieval-augmented-generation"
+   ],
+   "category": "Retrieval & Search",
+   "momentum": 66,
+   "rank": 80
+  },
+  {
+   "name": "opencode-mem",
+   "full_name": "tickernelz/opencode-mem",
+   "slug": "tickernelz-opencode-mem",
+   "url": "https://github.com/tickernelz/opencode-mem",
+   "owner": "tickernelz",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/10543415?v=4",
+   "stars": 1926,
+   "forks": 207,
+   "open_issues": 7,
+   "language": "TypeScript",
+   "license": "MIT",
+   "pushed_at": "2026-12-07T11:17:33Z",
+   "created_at": "2026-01-10T08:13:56Z",
+   "description": "OpenCode plugin that gives coding agents persistent memory using local vector database",
+   "topics": [
+    "ai",
+    "libsql",
+    "memory",
+    "opencode",
+    "opencode-plugin",
+    "turso",
+    "vector-database"
+   ],
+   "category": "Vector Databases",
+   "momentum": 66,
+   "rank": 81
   },
   {
    "name": "jvector",
@@ -2902,10 +2866,10 @@
    "owner_avatar": "https://avatars.githubusercontent.com/u/573369?v=4",
    "stars": 1758,
    "forks": 167,
-   "open_issues": 51,
+   "open_issues": 53,
    "language": "Java",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-07T22:21:07Z",
+   "pushed_at": "2026-12-08T20:17:01Z",
    "created_at": "2023-08-25T01:45:20Z",
    "description": "JVector: the most advanced embedded vector search engine",
    "topics": [
@@ -2919,6 +2883,42 @@
    ],
    "category": "Retrieval & Search",
    "momentum": 66,
+   "rank": 82
+  },
+  {
+   "name": "orama",
+   "full_name": "oramasearch/orama",
+   "slug": "oramasearch-orama",
+   "url": "https://github.com/oramasearch/orama",
+   "owner": "oramasearch",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/123180461?v=4",
+   "stars": 10634,
+   "forks": 409,
+   "open_issues": 40,
+   "language": "TypeScript",
+   "license": "NOASSERTION",
+   "pushed_at": "2026-10-18T16:53:33Z",
+   "created_at": "2022-05-10T12:01:50Z",
+   "description": "🌌  A complete search engine and RAG pipeline in your browser, server or edge network with support for full-text, vector, and hybrid search in less than 2kb.",
+   "topics": [
+    "algiorithm",
+    "data-structures",
+    "full-text",
+    "javascript",
+    "node",
+    "search",
+    "search-algorithm",
+    "search-engine",
+    "typescript",
+    "typo-tolerance",
+    "vector",
+    "vector-database",
+    "vector-database-embedding",
+    "vector-search",
+    "vector-search-engine"
+   ],
+   "category": "Embeddings",
+   "momentum": 65,
    "rank": 83
   },
   {
@@ -2987,7 +2987,7 @@
     "python",
     "rag"
    ],
-   "category": "Retrieval & Search",
+   "category": "Graph RAG",
    "momentum": 65,
    "rank": 85
   },
@@ -2998,9 +2998,9 @@
    "url": "https://github.com/milvus-io/pymilvus",
    "owner": "milvus-io",
    "owner_avatar": "https://avatars.githubusercontent.com/u/51735404?v=4",
-   "stars": 1427,
+   "stars": 1428,
    "forks": 515,
-   "open_issues": 450,
+   "open_issues": 452,
    "language": "Python",
    "license": "Apache-2.0",
    "pushed_at": "2026-12-07T08:58:03Z",
@@ -3054,11 +3054,11 @@
    "owner": "ArcadeData",
    "owner_avatar": "https://avatars.githubusercontent.com/u/32255470?v=4",
    "stars": 1280,
-   "forks": 176,
-   "open_issues": 1200,
+   "forks": 177,
+   "open_issues": 1035,
    "language": "Java",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-07T22:24:14Z",
+   "pushed_at": "2026-12-08T20:18:26Z",
    "created_at": "2021-08-16T16:01:29Z",
    "description": "ArcadeDB Multi-Model Database, one DBMS that supports SQL, Cypher, Gremlin, HTTP/JSON, MongoDB and Redis. ArcadeDB is a conceptual fork of OrientDB, the first Multi-Model DBMS. ArcadeDB supports Vector Embeddings.",
    "topics": [
@@ -3084,6 +3084,33 @@
    "category": "Embeddings",
    "momentum": 65,
    "rank": 88
+  },
+  {
+   "name": "VectorDBBench",
+   "full_name": "zilliztech/VectorDBBench",
+   "slug": "zilliztech-vectordbbench",
+   "url": "https://github.com/zilliztech/VectorDBBench",
+   "owner": "zilliztech",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/18416694?v=4",
+   "stars": 1207,
+   "forks": 461,
+   "open_issues": 156,
+   "language": "Python",
+   "license": "MIT",
+   "pushed_at": "2026-12-08T11:44:42Z",
+   "created_at": "2023-05-10T02:16:41Z",
+   "description": "Benchmark for vector databases.",
+   "topics": [
+    "benchmark",
+    "cost-effectiveness",
+    "performance",
+    "vector-database",
+    "vector-search",
+    "vectordb"
+   ],
+   "category": "Vector Databases",
+   "momentum": 65,
+   "rank": 89
   },
   {
    "name": "llmware",
@@ -3113,7 +3140,7 @@
    ],
    "category": "Ingestion & Parsing",
    "momentum": 64,
-   "rank": 89
+   "rank": 90
   },
   {
    "name": "chromem-go",
@@ -3149,7 +3176,7 @@
    ],
    "category": "Vector Databases",
    "momentum": 64,
-   "rank": 90
+   "rank": 91
   },
   {
    "name": "Awesome-RAG",
@@ -3159,8 +3186,8 @@
    "owner": "Danielskry",
    "owner_avatar": "https://avatars.githubusercontent.com/u/15195014?v=4",
    "stars": 1443,
-   "forks": 296,
-   "open_issues": 188,
+   "forks": 297,
+   "open_issues": 189,
    "language": "",
    "license": "CC0-1.0",
    "pushed_at": "2026-11-23T09:24:40Z",
@@ -3175,7 +3202,7 @@
    ],
    "category": "Retrieval & Search",
    "momentum": 63,
-   "rank": 91
+   "rank": 92
   },
   {
    "name": "Awesome-LLM-RAG",
@@ -3185,8 +3212,8 @@
    "owner": "jxzhangjhu",
    "owner_avatar": "https://avatars.githubusercontent.com/u/19910910?v=4",
    "stars": 1376,
-   "forks": 119,
-   "open_issues": 18,
+   "forks": 120,
+   "open_issues": 19,
    "language": "",
    "license": "",
    "pushed_at": "2026-11-26T19:19:39Z",
@@ -3203,7 +3230,7 @@
    ],
    "category": "Embeddings",
    "momentum": 63,
-   "rank": 92
+   "rank": 93
   },
   {
    "name": "sqlite-vector",
@@ -3223,33 +3250,6 @@
    "topics": [],
    "category": "RAG Frameworks",
    "momentum": 63,
-   "rank": 93
-  },
-  {
-   "name": "VectorDBBench",
-   "full_name": "zilliztech/VectorDBBench",
-   "slug": "zilliztech-vectordbbench",
-   "url": "https://github.com/zilliztech/VectorDBBench",
-   "owner": "zilliztech",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/18416694?v=4",
-   "stars": 1207,
-   "forks": 460,
-   "open_issues": 159,
-   "language": "Python",
-   "license": "MIT",
-   "pushed_at": "2026-12-01T02:08:53Z",
-   "created_at": "2023-05-10T02:16:41Z",
-   "description": "Benchmark for vector databases.",
-   "topics": [
-    "benchmark",
-    "cost-effectiveness",
-    "performance",
-    "vector-database",
-    "vector-search",
-    "vectordb"
-   ],
-   "category": "Vector Databases",
-   "momentum": 63,
    "rank": 94
   },
   {
@@ -3264,7 +3264,7 @@
    "open_issues": 12,
    "language": "Go",
    "license": "MIT",
-   "pushed_at": "2026-12-07T22:24:51Z",
+   "pushed_at": "2026-12-08T18:56:20Z",
    "created_at": "2025-12-06T15:46:33Z",
    "description": "Nornicdb is a distributed low-latency, Graph+Vector, Temporal MVCC with all sub-ms HNSW search, graph traversal, and writes. Using Neo4j Bolt/Cypher and qdrant's gRPC means you can switch with no changes while adding intelligent features like schemas, managed embeddings, reranking+llm, GPU accel, Auto-TLP, Policy-based Memory Decay, and MCP server.",
    "topics": [
@@ -3347,22 +3347,28 @@
    "rank": 97
   },
   {
-   "name": "latticedb",
-   "full_name": "jeffhajewski/latticedb",
-   "slug": "jeffhajewski-latticedb",
-   "url": "https://github.com/jeffhajewski/latticedb",
-   "owner": "jeffhajewski",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/3361501?v=4",
-   "stars": 767,
-   "forks": 41,
-   "open_issues": 3,
-   "language": "Zig",
-   "license": "MIT",
-   "pushed_at": "2026-12-02T17:22:54Z",
-   "created_at": "2025-12-20T18:43:22Z",
-   "description": "Embedded single-file knowledge graph database with vector search and full-text search for AI/RAG apps",
-   "topics": [],
-   "category": "Graph RAG",
+   "name": "local-rag",
+   "full_name": "jonfairbanks/local-rag",
+   "slug": "jonfairbanks-local-rag",
+   "url": "https://github.com/jonfairbanks/local-rag",
+   "owner": "jonfairbanks",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/1957806?v=4",
+   "stars": 765,
+   "forks": 96,
+   "open_issues": 4,
+   "language": "Python",
+   "license": "GPL-3.0",
+   "pushed_at": "2026-12-08T07:43:57Z",
+   "created_at": "2024-02-15T07:28:30Z",
+   "description": "Ingest files for retrieval augmented generation (RAG) with open-source Large Language Models (LLMs), all without 3rd parties or sensitive data leaving your network.",
+   "topics": [
+    "large-language-models",
+    "llm",
+    "ollama",
+    "rag",
+    "retrieval-augmented-generation"
+   ],
+   "category": "Ingestion & Parsing",
    "momentum": 62,
    "rank": 98
   },
@@ -3375,7 +3381,7 @@
    "owner_avatar": "https://avatars.githubusercontent.com/u/26842848?v=4",
    "stars": 727,
    "forks": 112,
-   "open_issues": 57,
+   "open_issues": 60,
    "language": "Python",
    "license": "Apache-2.0",
    "pushed_at": "2026-12-06T23:57:36Z",
@@ -3395,10 +3401,10 @@
    "owner_avatar": "https://avatars.githubusercontent.com/u/184314983?v=4",
    "stars": 695,
    "forks": 102,
-   "open_issues": 16,
+   "open_issues": 8,
    "language": "TypeScript",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-07T21:05:22Z",
+   "pushed_at": "2026-12-08T19:03:53Z",
    "created_at": "2025-10-28T04:35:14Z",
    "description": "Open-source TypeScript AI agent framework. Agents with long-term cognitive memory, multi-agent orchestration, runtime tool forging, RAG, guardrails and voice, across 14 LLM providers through one API.",
    "topics": [
@@ -3434,12 +3440,12 @@
    "url": "https://github.com/ggozad/haiku.rag",
    "owner": "ggozad",
    "owner_avatar": "https://avatars.githubusercontent.com/u/183103?v=4",
-   "stars": 677,
+   "stars": 679,
    "forks": 63,
    "open_issues": 5,
    "language": "Python",
    "license": "MIT",
-   "pushed_at": "2026-12-06T08:43:44Z",
+   "pushed_at": "2026-12-08T13:41:15Z",
    "created_at": "2024-10-13T15:12:23Z",
    "description": "Agentic RAG for local and self-hosted document search: hybrid retrieval, reranking and multimodal RAG on embedded LanceDB, with Docling parsing and an MCP server",
    "topics": [
@@ -3596,13 +3602,33 @@
    "rank": 105
   },
   {
+   "name": "latticedb",
+   "full_name": "jeffhajewski/latticedb",
+   "slug": "jeffhajewski-latticedb",
+   "url": "https://github.com/jeffhajewski/latticedb",
+   "owner": "jeffhajewski",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/3361501?v=4",
+   "stars": 767,
+   "forks": 41,
+   "open_issues": 3,
+   "language": "Zig",
+   "license": "MIT",
+   "pushed_at": "2026-12-02T17:22:54Z",
+   "created_at": "2025-12-20T18:43:22Z",
+   "description": "Embedded single-file knowledge graph database with vector search and full-text search for AI/RAG apps",
+   "topics": [],
+   "category": "Graph RAG",
+   "momentum": 61,
+   "rank": 106
+  },
+  {
    "name": "Rankify",
    "full_name": "DataScienceUIBK/Rankify",
    "slug": "datascienceuibk-rankify",
    "url": "https://github.com/DataScienceUIBK/Rankify",
    "owner": "DataScienceUIBK",
    "owner_avatar": "https://avatars.githubusercontent.com/u/154631672?v=4",
-   "stars": 683,
+   "stars": 685,
    "forks": 73,
    "open_issues": 8,
    "language": "Python",
@@ -3626,7 +3652,7 @@
    ],
    "category": "Reranking",
    "momentum": 61,
-   "rank": 106
+   "rank": 107
   },
   {
    "name": "XRAG",
@@ -3635,12 +3661,12 @@
    "url": "https://github.com/DocAILab/XRAG",
    "owner": "DocAILab",
    "owner_avatar": "https://avatars.githubusercontent.com/u/142860808?v=4",
-   "stars": 611,
+   "stars": 612,
    "forks": 18,
    "open_issues": 1,
    "language": "Python",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-07T09:53:17Z",
+   "pushed_at": "2026-12-08T11:54:03Z",
    "created_at": "2024-09-07T11:31:02Z",
    "description": "XRAG: eXamining the Core - Benchmarking Foundational Component Modules in Advanced Retrieval-Augmented Generation",
    "topics": [
@@ -3651,7 +3677,7 @@
    ],
    "category": "Retrieval & Search",
    "momentum": 61,
-   "rank": 107
+   "rank": 108
   },
   {
    "name": "deep-searcher",
@@ -3660,8 +3686,8 @@
    "url": "https://github.com/zilliztech/deep-searcher",
    "owner": "zilliztech",
    "owner_avatar": "https://avatars.githubusercontent.com/u/18416694?v=4",
-   "stars": 8418,
-   "forks": 823,
+   "stars": 8419,
+   "forks": 824,
    "open_issues": 66,
    "language": "Python",
    "license": "Apache-2.0",
@@ -3689,7 +3715,7 @@
    ],
    "category": "Vector Databases",
    "momentum": 60,
-   "rank": 108
+   "rank": 109
   },
   {
    "name": "rag",
@@ -3714,32 +3740,6 @@
    ],
    "category": "Retrieval & Search",
    "momentum": 60,
-   "rank": 109
-  },
-  {
-   "name": "local-rag",
-   "full_name": "jonfairbanks/local-rag",
-   "slug": "jonfairbanks-local-rag",
-   "url": "https://github.com/jonfairbanks/local-rag",
-   "owner": "jonfairbanks",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/1957806?v=4",
-   "stars": 765,
-   "forks": 96,
-   "open_issues": 11,
-   "language": "Python",
-   "license": "GPL-3.0",
-   "pushed_at": "2026-11-23T17:13:03Z",
-   "created_at": "2024-02-15T07:28:30Z",
-   "description": "Ingest files for retrieval augmented generation (RAG) with open-source Large Language Models (LLMs), all without 3rd parties or sensitive data leaving your network.",
-   "topics": [
-    "large-language-models",
-    "llm",
-    "ollama",
-    "rag",
-    "retrieval-augmented-generation"
-   ],
-   "category": "Ingestion & Parsing",
-   "momentum": 60,
    "rank": 110
   },
   {
@@ -3754,7 +3754,7 @@
    "open_issues": 4,
    "language": "Java",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-06T01:34:32Z",
+   "pushed_at": "2026-12-08T14:32:30Z",
    "created_at": "2025-03-04T23:42:44Z",
    "description": "Java AI application development framework (supports LLM-tool,skill; RAG; MCP; Agent-ReAct,Team-Agent). Compatible with java8 ~ java26. It can also be embedded in SpringBoot, jFinal, Vert.x, Quarkus, and other frameworks.",
    "topics": [
@@ -3779,37 +3779,13 @@
    "rank": 111
   },
   {
-   "name": "happy-llm",
-   "full_name": "datawhalechina/happy-llm",
-   "slug": "datawhalechina-happy-llm",
-   "url": "https://github.com/datawhalechina/happy-llm",
-   "owner": "datawhalechina",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/46047812?v=4",
-   "stars": 35232,
-   "forks": 3352,
-   "open_issues": 86,
-   "language": "Jupyter Notebook",
-   "license": "NOASSERTION",
-   "pushed_at": "2026-08-08T17:18:48Z",
-   "created_at": "2024-05-28T03:22:50Z",
-   "description": "📚 从零开始构建大模型",
-   "topics": [
-    "agent",
-    "llm",
-    "rag"
-   ],
-   "category": "RAG Frameworks",
-   "momentum": 59,
-   "rank": 112
-  },
-  {
    "name": "HippoRAG",
    "full_name": "OSU-NLP-Group/HippoRAG",
    "slug": "osu-nlp-group-hipporag",
    "url": "https://github.com/OSU-NLP-Group/HippoRAG",
    "owner": "OSU-NLP-Group",
    "owner_avatar": "https://avatars.githubusercontent.com/u/92067480?v=4",
-   "stars": 4176,
+   "stars": 4177,
    "forks": 442,
    "open_issues": 9,
    "language": "Python",
@@ -3820,7 +3796,7 @@
    "topics": [],
    "category": "Graph RAG",
    "momentum": 59,
-   "rank": 113
+   "rank": 112
   },
   {
    "name": "dingo",
@@ -3853,7 +3829,7 @@
    ],
    "category": "Vector Databases",
    "momentum": 59,
-   "rank": 114
+   "rank": 113
   },
   {
    "name": "khoj",
@@ -3862,8 +3838,8 @@
    "url": "https://github.com/khoj-ai/khoj",
    "owner": "khoj-ai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/134046886?v=4",
-   "stars": 38380,
-   "forks": 2582,
+   "stars": 38392,
+   "forks": 2584,
    "open_issues": 182,
    "language": "Python",
    "license": "AGPL-3.0",
@@ -3894,6 +3870,30 @@
    ],
    "category": "RAG Frameworks",
    "momentum": 58,
+   "rank": 114
+  },
+  {
+   "name": "happy-llm",
+   "full_name": "datawhalechina/happy-llm",
+   "slug": "datawhalechina-happy-llm",
+   "url": "https://github.com/datawhalechina/happy-llm",
+   "owner": "datawhalechina",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/46047812?v=4",
+   "stars": 35251,
+   "forks": 3354,
+   "open_issues": 86,
+   "language": "Jupyter Notebook",
+   "license": "NOASSERTION",
+   "pushed_at": "2026-08-08T17:18:48Z",
+   "created_at": "2024-05-28T03:22:50Z",
+   "description": "📚 从零开始构建大模型",
+   "topics": [
+    "agent",
+    "llm",
+    "rag"
+   ],
+   "category": "RAG Frameworks",
+   "momentum": 58,
    "rank": 115
   },
   {
@@ -3903,7 +3903,7 @@
    "url": "https://github.com/superlinear-ai/raglite",
    "owner": "superlinear-ai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/32849250?v=4",
-   "stars": 1218,
+   "stars": 1219,
    "forks": 118,
    "open_issues": 21,
    "language": "Python",
@@ -3934,33 +3934,6 @@
    "category": "Vector Databases",
    "momentum": 58,
    "rank": 116
-  },
-  {
-   "name": "swiss_army_llama",
-   "full_name": "Dicklesworthstone/swiss_army_llama",
-   "slug": "dicklesworthstone-swiss-army-llama",
-   "url": "https://github.com/Dicklesworthstone/swiss_army_llama",
-   "owner": "Dicklesworthstone",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/35050222?v=4",
-   "stars": 1053,
-   "forks": 67,
-   "open_issues": 0,
-   "language": "Python",
-   "license": "",
-   "pushed_at": "2026-11-01T17:36:21Z",
-   "created_at": "2023-08-08T01:23:30Z",
-   "description": "A FastAPI service for semantic text search using precomputed embeddings and advanced similarity measures, with built-in support for various file types through textract.",
-   "topics": [
-    "embedding-similarity",
-    "embedding-vectors",
-    "embeddings",
-    "llama2",
-    "llamacpp",
-    "semantic-search"
-   ],
-   "category": "Embeddings",
-   "momentum": 58,
-   "rank": 117
   },
   {
    "name": "knowledge-rag",
@@ -4001,6 +3974,33 @@
    ],
    "category": "Vector Databases",
    "momentum": 58,
+   "rank": 117
+  },
+  {
+   "name": "swiss_army_llama",
+   "full_name": "Dicklesworthstone/swiss_army_llama",
+   "slug": "dicklesworthstone-swiss-army-llama",
+   "url": "https://github.com/Dicklesworthstone/swiss_army_llama",
+   "owner": "Dicklesworthstone",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/35050222?v=4",
+   "stars": 1053,
+   "forks": 67,
+   "open_issues": 0,
+   "language": "Python",
+   "license": "",
+   "pushed_at": "2026-11-01T17:36:21Z",
+   "created_at": "2023-08-08T01:23:30Z",
+   "description": "A FastAPI service for semantic text search using precomputed embeddings and advanced similarity measures, with built-in support for various file types through textract.",
+   "topics": [
+    "embedding-similarity",
+    "embedding-vectors",
+    "embeddings",
+    "llama2",
+    "llamacpp",
+    "semantic-search"
+   ],
+   "category": "Embeddings",
+   "momentum": 57,
    "rank": 118
   },
   {
@@ -4011,7 +4011,7 @@
    "owner": "Yigtwxx",
    "owner_avatar": "https://avatars.githubusercontent.com/u/156921875?v=4",
    "stars": 302,
-   "forks": 94,
+   "forks": 97,
    "open_issues": 2,
    "language": "Python",
    "license": "CC0-1.0",
@@ -4052,7 +4052,7 @@
    "owner": "Azure-Samples",
    "owner_avatar": "https://avatars.githubusercontent.com/u/1844662?v=4",
    "stars": 846,
-   "forks": 691,
+   "forks": 690,
    "open_issues": 72,
    "language": "C#",
    "license": "MIT",
@@ -4073,14 +4073,55 @@
    "rank": 120
   },
   {
+   "name": "Llamatik",
+   "full_name": "llamatik/Llamatik",
+   "slug": "llamatik-llamatik",
+   "url": "https://github.com/llamatik/Llamatik",
+   "owner": "llamatik",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/287465123?v=4",
+   "stars": 244,
+   "forks": 40,
+   "open_issues": 16,
+   "language": "Kotlin",
+   "license": "NOASSERTION",
+   "pushed_at": "2026-12-02T17:53:42Z",
+   "created_at": "2025-07-17T09:27:56Z",
+   "description": "True on-device AI SDK for Kotlin Multiplatform (Android, iOS, Desktop, JVM, WASM). LLM inference, Speech-to-Text, Image Generation, Agent Framework and RAG — powered by llama.cpp, whisper.cpp and stable-diffusion.cpp.",
+   "topics": [
+    "ai",
+    "android",
+    "desktop",
+    "edge-ai",
+    "ggml",
+    "inference",
+    "ios",
+    "kmp",
+    "kmp-library",
+    "kotlin",
+    "ktor",
+    "llama",
+    "llama-cpp",
+    "llm",
+    "mobile-ai",
+    "multiplatform",
+    "offline-ai",
+    "on-device-ai",
+    "privacy",
+    "rag"
+   ],
+   "category": "RAG Frameworks",
+   "momentum": 56,
+   "rank": 121
+  },
+  {
    "name": "colpali",
    "full_name": "illuin-tech/colpali",
    "slug": "illuin-tech-colpali",
    "url": "https://github.com/illuin-tech/colpali",
    "owner": "illuin-tech",
    "owner_avatar": "https://avatars.githubusercontent.com/u/26204301?v=4",
-   "stars": 2865,
-   "forks": 270,
+   "stars": 2866,
+   "forks": 271,
    "open_issues": 10,
    "language": "Python",
    "license": "MIT",
@@ -4097,7 +4138,7 @@
    ],
    "category": "Retrieval & Search",
    "momentum": 55,
-   "rank": 121
+   "rank": 122
   },
   {
    "name": "osintgpt",
@@ -4125,7 +4166,7 @@
    ],
    "category": "Vector Databases",
    "momentum": 55,
-   "rank": 122
+   "rank": 123
   },
   {
    "name": "endee",
@@ -4134,7 +4175,7 @@
    "url": "https://github.com/endee-io/endee",
    "owner": "endee-io",
    "owner_avatar": "https://avatars.githubusercontent.com/u/241616584?v=4",
-   "stars": 1281,
+   "stars": 1280,
    "forks": 1643,
    "open_issues": 19,
    "language": "",
@@ -4156,7 +4197,7 @@
    ],
    "category": "Vector Databases",
    "momentum": 54,
-   "rank": 123
+   "rank": 124
   },
   {
    "name": "RAG-FiT",
@@ -4185,7 +4226,80 @@
    ],
    "category": "Retrieval & Search",
    "momentum": 53,
-   "rank": 124
+   "rank": 125
+  },
+  {
+   "name": "DeepRAG",
+   "full_name": "wzxsdf/DeepRAG",
+   "slug": "wzxsdf-deeprag",
+   "url": "https://github.com/wzxsdf/DeepRAG",
+   "owner": "wzxsdf",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/178989639?v=4",
+   "stars": 104,
+   "forks": 1,
+   "open_issues": 1,
+   "language": "Python",
+   "license": "MIT",
+   "pushed_at": "2026-12-08T07:17:06Z",
+   "created_at": "2026-08-02T16:07:24Z",
+   "description": "基于 LangGraph 的 Agentic RAG 问答系统: Corrective RAG (CRAG) 纠正式检索自纠闭环 · BGE-M3/BM25 混合召回 · Cross-Encoder 重排 · 断点续跑消融评测 | Corrective RAG (CRAG) reference implementation on LangGraph: hybrid retrieval, rerank & eval harness",
+   "topics": [
+    "agentic-rag",
+    "bge-m3",
+    "chinese-nlp",
+    "corrective-rag",
+    "crag",
+    "evaluation-harness",
+    "fastapi",
+    "hybrid-search",
+    "knowledge-base",
+    "langgraph",
+    "llm",
+    "llm-agent",
+    "mysql",
+    "qdrant",
+    "rag",
+    "rag-chatbot",
+    "rag-evaluation",
+    "redis",
+    "rerank",
+    "retrieval-augmented-generation"
+   ],
+   "category": "Graph RAG",
+   "momentum": 53,
+   "rank": 126
+  },
+  {
+   "name": "Prompt-Engineering-Guide",
+   "full_name": "dair-ai/Prompt-Engineering-Guide",
+   "slug": "dair-ai-prompt-engineering-guide",
+   "url": "https://github.com/dair-ai/Prompt-Engineering-Guide",
+   "owner": "dair-ai",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/30384625?v=4",
+   "stars": 80650,
+   "forks": 8825,
+   "open_issues": 301,
+   "language": "MDX",
+   "license": "MIT",
+   "pushed_at": "2026-03-11T20:09:13Z",
+   "created_at": "2022-12-16T16:04:50Z",
+   "description": "🐙 Guides, papers, lessons, notebooks and resources for prompt engineering, context engineering, RAG, and AI Agents.",
+   "topics": [
+    "agent",
+    "agents",
+    "ai-agents",
+    "chatgpt",
+    "deep-learning",
+    "generative-ai",
+    "language-model",
+    "llms",
+    "openai",
+    "prompt-engineering",
+    "rag"
+   ],
+   "category": "RAG Frameworks",
+   "momentum": 52,
+   "rank": 127
   },
   {
    "name": "RAGLight",
@@ -4224,81 +4338,49 @@
     "vector-database"
    ],
    "category": "Vector Databases",
-   "momentum": 53,
-   "rank": 125
+   "momentum": 52,
+   "rank": 128
   },
   {
-   "name": "DeepRAG",
-   "full_name": "wzxsdf/DeepRAG",
-   "slug": "wzxsdf-deeprag",
-   "url": "https://github.com/wzxsdf/DeepRAG",
-   "owner": "wzxsdf",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/178989639?v=4",
-   "stars": 102,
-   "forks": 1,
-   "open_issues": 1,
+   "name": "PocketFlow",
+   "full_name": "The-Pocket/PocketFlow",
+   "slug": "the-pocket-pocketflow",
+   "url": "https://github.com/The-Pocket/PocketFlow",
+   "owner": "The-Pocket",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/193350244?v=4",
+   "stars": 11382,
+   "forks": 1228,
+   "open_issues": 88,
    "language": "Python",
    "license": "MIT",
-   "pushed_at": "2026-12-07T18:43:09Z",
-   "created_at": "2026-08-02T16:07:24Z",
-   "description": "基于 LangGraph 的 Agentic RAG 问答系统: Corrective RAG (CRAG) 纠正式检索自纠闭环 · BGE-M3/BM25 混合召回 · Cross-Encoder 重排 · 断点续跑消融评测 | Corrective RAG (CRAG) reference implementation on LangGraph: hybrid retrieval, rerank & eval harness",
+   "pushed_at": "2026-07-26T16:13:20Z",
+   "created_at": "2024-12-24T02:43:30Z",
+   "description": "Pocket Flow: 100-line LLM framework. Let Agents build Agents!",
    "topics": [
-    "agentic-rag",
-    "bge-m3",
-    "chinese-nlp",
-    "corrective-rag",
-    "crag",
-    "evaluation-harness",
-    "fastapi",
-    "hybrid-search",
-    "knowledge-base",
-    "langgraph",
-    "llm",
-    "llm-agent",
-    "mysql",
-    "qdrant",
-    "rag",
-    "rag-chatbot",
-    "rag-evaluation",
-    "redis",
-    "rerank",
-    "retrieval-augmented-generation"
-   ],
-   "category": "Vector Databases",
-   "momentum": 53,
-   "rank": 126
-  },
-  {
-   "name": "Prompt-Engineering-Guide",
-   "full_name": "dair-ai/Prompt-Engineering-Guide",
-   "slug": "dair-ai-prompt-engineering-guide",
-   "url": "https://github.com/dair-ai/Prompt-Engineering-Guide",
-   "owner": "dair-ai",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/30384625?v=4",
-   "stars": 80632,
-   "forks": 8823,
-   "open_issues": 301,
-   "language": "MDX",
-   "license": "MIT",
-   "pushed_at": "2026-03-11T20:09:13Z",
-   "created_at": "2022-12-16T16:04:50Z",
-   "description": "🐙 Guides, papers, lessons, notebooks and resources for prompt engineering, context engineering, RAG, and AI Agents.",
-   "topics": [
-    "agent",
+    "agentic-ai",
+    "agentic-framework",
+    "agentic-workflow",
     "agents",
-    "ai-agents",
-    "chatgpt",
-    "deep-learning",
-    "generative-ai",
-    "language-model",
-    "llms",
-    "openai",
-    "prompt-engineering",
-    "rag"
+    "ai-framework",
+    "ai-frameworks",
+    "aiagent",
+    "aiagents",
+    "artificial-intelligence",
+    "flow-based-programming",
+    "flow-engineering",
+    "large-language-model",
+    "large-language-models",
+    "llm-agent",
+    "llm-framework",
+    "pocket-flow",
+    "pocketflow",
+    "retrieval-augmented-generation",
+    "workflow",
+    "workflow-orchestration"
    ],
-   "category": "RAG Frameworks",
-   "momentum": 52,
-   "rank": 127
+   "category": "Retrieval & Search",
+   "momentum": 51,
+   "rank": 129
   },
   {
    "name": "vectordb",
@@ -4335,49 +4417,8 @@
     "vector-search"
    ],
    "category": "Vector Databases",
-   "momentum": 52,
-   "rank": 128
-  },
-  {
-   "name": "PocketFlow",
-   "full_name": "The-Pocket/PocketFlow",
-   "slug": "the-pocket-pocketflow",
-   "url": "https://github.com/The-Pocket/PocketFlow",
-   "owner": "The-Pocket",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/193350244?v=4",
-   "stars": 11380,
-   "forks": 1227,
-   "open_issues": 88,
-   "language": "Python",
-   "license": "MIT",
-   "pushed_at": "2026-07-26T16:13:20Z",
-   "created_at": "2024-12-24T02:43:30Z",
-   "description": "Pocket Flow: 100-line LLM framework. Let Agents build Agents!",
-   "topics": [
-    "agentic-ai",
-    "agentic-framework",
-    "agentic-workflow",
-    "agents",
-    "ai-framework",
-    "ai-frameworks",
-    "aiagent",
-    "aiagents",
-    "artificial-intelligence",
-    "flow-based-programming",
-    "flow-engineering",
-    "large-language-model",
-    "large-language-models",
-    "llm-agent",
-    "llm-framework",
-    "pocket-flow",
-    "pocketflow",
-    "retrieval-augmented-generation",
-    "workflow",
-    "workflow-orchestration"
-   ],
-   "category": "Retrieval & Search",
    "momentum": 51,
-   "rank": 129
+   "rank": 130
   },
   {
    "name": "Langchain-Chatchat",
@@ -4386,8 +4427,8 @@
    "url": "https://github.com/chatchat-space/Langchain-Chatchat",
    "owner": "chatchat-space",
    "owner_avatar": "https://avatars.githubusercontent.com/u/139558948?v=4",
-   "stars": 38724,
-   "forks": 6239,
+   "stars": 38726,
+   "forks": 6238,
    "open_issues": 21,
    "language": "Python",
    "license": "Apache-2.0",
@@ -4418,7 +4459,7 @@
    ],
    "category": "Vector Databases",
    "momentum": 49,
-   "rank": 130
+   "rank": 131
   },
   {
    "name": "vlite",
@@ -4438,7 +4479,7 @@
    "topics": [],
    "category": "Vector Databases",
    "momentum": 49,
-   "rank": 131
+   "rank": 132
   },
   {
    "name": "storm",
@@ -4447,7 +4488,7 @@
    "url": "https://github.com/stanford-oval/storm",
    "owner": "stanford-oval",
    "owner_avatar": "https://avatars.githubusercontent.com/u/13667124?v=4",
-   "stars": 32022,
+   "stars": 32025,
    "forks": 3029,
    "open_issues": 126,
    "language": "Python",
@@ -4468,7 +4509,7 @@
    ],
    "category": "Retrieval & Search",
    "momentum": 48,
-   "rank": 132
+   "rank": 133
   },
   {
    "name": "hakari-bench",
@@ -4477,7 +4518,7 @@
    "url": "https://github.com/hakari-bench/hakari-bench",
    "owner": "hakari-bench",
    "owner_avatar": "https://avatars.githubusercontent.com/u/281074834?v=4",
-   "stars": 35,
+   "stars": 36,
    "forks": 3,
    "open_issues": 0,
    "language": "Python",
@@ -4490,7 +4531,7 @@
    ],
    "category": "Reranking",
    "momentum": 48,
-   "rank": 133
+   "rank": 134
   },
   {
    "name": "jev-rag",
@@ -4531,26 +4572,6 @@
    ],
    "category": "Reranking",
    "momentum": 48,
-   "rank": 134
-  },
-  {
-   "name": "RAGMeUp",
-   "full_name": "SensAI-PT/RAGMeUp",
-   "slug": "sensai-pt-ragmeup",
-   "url": "https://github.com/SensAI-PT/RAGMeUp",
-   "owner": "SensAI-PT",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/262992572?v=4",
-   "stars": 679,
-   "forks": 98,
-   "open_issues": 1,
-   "language": "Python",
-   "license": "Apache-2.0",
-   "pushed_at": "2026-09-12T13:11:34Z",
-   "created_at": "2024-05-22T10:53:56Z",
-   "description": "Generic rag framework to apply the power of LLMs on any given dataset",
-   "topics": [],
-   "category": "RAG Frameworks",
-   "momentum": 47,
    "rank": 135
   },
   {
@@ -4618,6 +4639,26 @@
    "rank": 137
   },
   {
+   "name": "RAGMeUp",
+   "full_name": "SensAI-PT/RAGMeUp",
+   "slug": "sensai-pt-ragmeup",
+   "url": "https://github.com/SensAI-PT/RAGMeUp",
+   "owner": "SensAI-PT",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/262992572?v=4",
+   "stars": 680,
+   "forks": 98,
+   "open_issues": 1,
+   "language": "Python",
+   "license": "Apache-2.0",
+   "pushed_at": "2026-09-12T13:11:34Z",
+   "created_at": "2024-05-22T10:53:56Z",
+   "description": "Generic rag framework to apply the power of LLMs on any given dataset",
+   "topics": [],
+   "category": "RAG Frameworks",
+   "momentum": 46,
+   "rank": 138
+  },
+  {
    "name": "multimodal-product-discovery",
    "full_name": "Jiarui-0410/multimodal-product-discovery",
    "slug": "jiarui-0410-multimodal-product-discovery",
@@ -4635,7 +4676,7 @@
    "topics": [],
    "category": "Reranking",
    "momentum": 46,
-   "rank": 138
+   "rank": 139
   },
   {
    "name": "msmarco-genqa",
@@ -4662,7 +4703,7 @@
    ],
    "category": "Reranking",
    "momentum": 46,
-   "rank": 139
+   "rank": 140
   },
   {
    "name": "ai-memory-vault",
@@ -4703,43 +4744,6 @@
    ],
    "category": "Vector Databases",
    "momentum": 45,
-   "rank": 140
-  },
-  {
-   "name": "open-retrievals",
-   "full_name": "LongxingTan/open-retrievals",
-   "slug": "longxingtan-open-retrievals",
-   "url": "https://github.com/LongxingTan/open-retrievals",
-   "owner": "LongxingTan",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/18618408?v=4",
-   "stars": 71,
-   "forks": 12,
-   "open_issues": 5,
-   "language": "Python",
-   "license": "Apache-2.0",
-   "pushed_at": "2026-10-29T04:25:21Z",
-   "created_at": "2024-03-08T18:31:26Z",
-   "description": "All-in-One: Text Embedding, Retrieval, Reranking and RAG in Transformers",
-   "topics": [
-    "advanced-rag",
-    "contrastive-learning",
-    "embeddings",
-    "finetuning",
-    "information-retrieval",
-    "llm",
-    "llm-embeddings",
-    "llm-rerankers",
-    "nlp",
-    "rag",
-    "rag-rerank",
-    "rag-retrieval",
-    "retrieval",
-    "sentence-embedding",
-    "sentence-similarity",
-    "triplet-loss"
-   ],
-   "category": "Reranking",
-   "momentum": 45,
    "rank": 141
   },
   {
@@ -4775,6 +4779,43 @@
    "rank": 142
   },
   {
+   "name": "open-retrievals",
+   "full_name": "LongxingTan/open-retrievals",
+   "slug": "longxingtan-open-retrievals",
+   "url": "https://github.com/LongxingTan/open-retrievals",
+   "owner": "LongxingTan",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/18618408?v=4",
+   "stars": 71,
+   "forks": 12,
+   "open_issues": 5,
+   "language": "Python",
+   "license": "Apache-2.0",
+   "pushed_at": "2026-10-29T04:25:21Z",
+   "created_at": "2024-03-08T18:31:26Z",
+   "description": "All-in-One: Text Embedding, Retrieval, Reranking and RAG in Transformers",
+   "topics": [
+    "advanced-rag",
+    "contrastive-learning",
+    "embeddings",
+    "finetuning",
+    "information-retrieval",
+    "llm",
+    "llm-embeddings",
+    "llm-rerankers",
+    "nlp",
+    "rag",
+    "rag-rerank",
+    "rag-retrieval",
+    "retrieval",
+    "sentence-embedding",
+    "sentence-similarity",
+    "triplet-loss"
+   ],
+   "category": "Reranking",
+   "momentum": 44,
+   "rank": 143
+  },
+  {
    "name": "rag-enterprise",
    "full_name": "wangchuanbo123/rag-enterprise",
    "slug": "wangchuanbo123-rag-enterprise",
@@ -4794,7 +4835,7 @@
    ],
    "category": "Reranking",
    "momentum": 44,
-   "rank": 143
+   "rank": 144
   },
   {
    "name": "RAGHub",
@@ -4803,7 +4844,7 @@
    "url": "https://github.com/Andrew-Jang/RAGHub",
    "owner": "Andrew-Jang",
    "owner_avatar": "https://avatars.githubusercontent.com/u/25209058?v=4",
-   "stars": 2022,
+   "stars": 2024,
    "forks": 190,
    "open_issues": 9,
    "language": "",
@@ -4825,7 +4866,7 @@
    ],
    "category": "Retrieval & Search",
    "momentum": 43,
-   "rank": 144
+   "rank": 145
   },
   {
    "name": "deeplake",
@@ -4865,7 +4906,7 @@
    ],
    "category": "Retrieval & Search",
    "momentum": 42,
-   "rank": 145
+   "rank": 146
   },
   {
    "name": "reor",
@@ -4875,7 +4916,7 @@
    "owner": "reorproject",
    "owner_avatar": "https://avatars.githubusercontent.com/u/152097434?v=4",
    "stars": 8524,
-   "forks": 524,
+   "forks": 523,
    "open_issues": 127,
    "language": "JavaScript",
    "license": "AGPL-3.0",
@@ -4898,7 +4939,7 @@
    ],
    "category": "Vector Databases",
    "momentum": 42,
-   "rank": 146
+   "rank": 147
   },
   {
    "name": "R2R",
@@ -4907,7 +4948,7 @@
    "url": "https://github.com/SciPhi-AI/R2R",
    "owner": "SciPhi-AI",
    "owner_avatar": "https://avatars.githubusercontent.com/u/148402514?v=4",
-   "stars": 8126,
+   "stars": 8130,
    "forks": 664,
    "open_issues": 133,
    "language": "Python",
@@ -4927,7 +4968,7 @@
    ],
    "category": "Retrieval & Search",
    "momentum": 41,
-   "rank": 147
+   "rank": 148
   },
   {
    "name": "Verba",
@@ -4947,7 +4988,7 @@
    "topics": [],
    "category": "Vector Databases",
    "momentum": 41,
-   "rank": 148
+   "rank": 149
   },
   {
    "name": "postgresml",
@@ -4985,7 +5026,7 @@
    ],
    "category": "Embeddings",
    "momentum": 41,
-   "rank": 149
+   "rank": 150
   },
   {
    "name": "airweave",
@@ -4994,7 +5035,7 @@
    "url": "https://github.com/airweave-ai/airweave",
    "owner": "airweave-ai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/192721200?v=4",
-   "stars": 6539,
+   "stars": 6540,
    "forks": 816,
    "open_issues": 103,
    "language": "Python",
@@ -5026,7 +5067,7 @@
    ],
    "category": "Retrieval & Search",
    "momentum": 40,
-   "rank": 150
+   "rank": 151
   },
   {
    "name": "MineContext",
@@ -5036,7 +5077,7 @@
    "owner": "volcengine",
    "owner_avatar": "https://avatars.githubusercontent.com/u/67365215?v=4",
    "stars": 5562,
-   "forks": 417,
+   "forks": 416,
    "open_issues": 135,
    "language": "Python",
    "license": "Apache-2.0",
@@ -5061,7 +5102,7 @@
    ],
    "category": "Embeddings",
    "momentum": 40,
-   "rank": 151
+   "rank": 152
   },
   {
    "name": "TaskingAI",
@@ -5093,26 +5134,6 @@
    ],
    "category": "Retrieval & Search",
    "momentum": 39,
-   "rank": 152
-  },
-  {
-   "name": "RAG_Techniques_CN",
-   "full_name": "tangpan360/RAG_Techniques_CN",
-   "slug": "tangpan360-rag-techniques-cn",
-   "url": "https://github.com/tangpan360/RAG_Techniques_CN",
-   "owner": "tangpan360",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/72056932?v=4",
-   "stars": 97,
-   "forks": 11,
-   "open_issues": 0,
-   "language": "Jupyter Notebook",
-   "license": "",
-   "pushed_at": "2026-09-17T02:31:09Z",
-   "created_at": "2026-06-15T12:31:34Z",
-   "description": "本仓库囊括了 RAG 中各技术点的学习案例。包括各种调优方法示例：chunk / query enhancement / retrieval / rerank / compression；  可靠性增强：相关性过滤、groundedness 检查、证据高亮；高级架构：RAPTOR / GraphRAG / Self-RAG / CRAG / MemoRAG 等。",
-   "topics": [],
-   "category": "Graph RAG",
-   "momentum": 39,
    "rank": 153
   },
   {
@@ -5134,31 +5155,6 @@
    "category": "Reranking",
    "momentum": 39,
    "rank": 154
-  },
-  {
-   "name": "CORAG",
-   "full_name": "harinaralasetty/CORAG",
-   "slug": "harinaralasetty-corag",
-   "url": "https://github.com/harinaralasetty/CORAG",
-   "owner": "harinaralasetty",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/45716271?v=4",
-   "stars": 26,
-   "forks": 3,
-   "open_issues": 0,
-   "language": "Python",
-   "license": "Apache-2.0",
-   "pushed_at": "2026-10-21T02:00:59Z",
-   "created_at": "2024-05-18T14:15:04Z",
-   "description": "A highly contextualized retrieval system integrating Large Language Models (LLMs), embeddings, and a dynamic agent-driven framework. Supports PDF and audio file processing, conversational memory, and tool integration (search, calculator). Features advanced HNSW indexing and reranking for accurate information retrieval.",
-   "topics": [
-    "generative-ai",
-    "large-language-models",
-    "retrieval-augmented-generation",
-    "streamlit"
-   ],
-   "category": "Reranking",
-   "momentum": 39,
-   "rank": 155
   },
   {
    "name": "cozo",
@@ -5192,7 +5188,7 @@
    ],
    "category": "Vector Databases",
    "momentum": 38,
-   "rank": 156
+   "rank": 155
   },
   {
    "name": "kuzu",
@@ -5224,7 +5220,7 @@
    ],
    "category": "RAG Frameworks",
    "momentum": 38,
-   "rank": 157
+   "rank": 156
   },
   {
    "name": "VideoRAG",
@@ -5233,8 +5229,8 @@
    "url": "https://github.com/HKUDS/VideoRAG",
    "owner": "HKUDS",
    "owner_avatar": "https://avatars.githubusercontent.com/u/118165258?v=4",
-   "stars": 3541,
-   "forks": 495,
+   "stars": 3544,
+   "forks": 496,
    "open_issues": 25,
    "language": "Python",
    "license": "NOASSERTION",
@@ -5251,7 +5247,52 @@
    ],
    "category": "Retrieval & Search",
    "momentum": 38,
+   "rank": 157
+  },
+  {
+   "name": "RAG_Techniques_CN",
+   "full_name": "tangpan360/RAG_Techniques_CN",
+   "slug": "tangpan360-rag-techniques-cn",
+   "url": "https://github.com/tangpan360/RAG_Techniques_CN",
+   "owner": "tangpan360",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/72056932?v=4",
+   "stars": 97,
+   "forks": 11,
+   "open_issues": 0,
+   "language": "Jupyter Notebook",
+   "license": "",
+   "pushed_at": "2026-09-17T02:31:09Z",
+   "created_at": "2026-06-15T12:31:34Z",
+   "description": "本仓库囊括了 RAG 中各技术点的学习案例。包括各种调优方法示例：chunk / query enhancement / retrieval / rerank / compression；  可靠性增强：相关性过滤、groundedness 检查、证据高亮；高级架构：RAPTOR / GraphRAG / Self-RAG / CRAG / MemoRAG 等。",
+   "topics": [],
+   "category": "Graph RAG",
+   "momentum": 38,
    "rank": 158
+  },
+  {
+   "name": "CORAG",
+   "full_name": "harinaralasetty/CORAG",
+   "slug": "harinaralasetty-corag",
+   "url": "https://github.com/harinaralasetty/CORAG",
+   "owner": "harinaralasetty",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/45716271?v=4",
+   "stars": 26,
+   "forks": 3,
+   "open_issues": 0,
+   "language": "Python",
+   "license": "Apache-2.0",
+   "pushed_at": "2026-10-21T02:00:59Z",
+   "created_at": "2024-05-18T14:15:04Z",
+   "description": "A highly contextualized retrieval system integrating Large Language Models (LLMs), embeddings, and a dynamic agent-driven framework. Supports PDF and audio file processing, conversational memory, and tool integration (search, calculator). Features advanced HNSW indexing and reranking for accurate information retrieval.",
+   "topics": [
+    "generative-ai",
+    "large-language-models",
+    "retrieval-augmented-generation",
+    "streamlit"
+   ],
+   "category": "Reranking",
+   "momentum": 38,
+   "rank": 159
   },
   {
    "name": "vault-ai",
@@ -5260,8 +5301,8 @@
    "url": "https://github.com/pashpashpash/vault-ai",
    "owner": "pashpashpash",
    "owner_avatar": "https://avatars.githubusercontent.com/u/20898225?v=4",
-   "stars": 3383,
-   "forks": 290,
+   "stars": 3382,
+   "forks": 289,
    "open_issues": 49,
    "language": "JavaScript",
    "license": "MIT",
@@ -5290,7 +5331,7 @@
    ],
    "category": "Vector Databases",
    "momentum": 37,
-   "rank": 159
+   "rank": 160
   },
   {
    "name": "rag-web-ui",
@@ -5316,7 +5357,7 @@
    ],
    "category": "Retrieval & Search",
    "momentum": 37,
-   "rank": 160
+   "rank": 161
   },
   {
    "name": "ChatRTX",
@@ -5336,7 +5377,7 @@
    "topics": [],
    "category": "Retrieval & Search",
    "momentum": 37,
-   "rank": 161
+   "rank": 162
   },
   {
    "name": "prompttools",
@@ -5366,7 +5407,7 @@
    ],
    "category": "Vector Databases",
    "momentum": 37,
-   "rank": 162
+   "rank": 163
   },
   {
    "name": "FlashRank",
@@ -5398,7 +5439,7 @@
    ],
    "category": "Reranking",
    "momentum": 37,
-   "rank": 163
+   "rank": 164
   },
   {
    "name": "trieve",
@@ -5407,7 +5448,7 @@
    "url": "https://github.com/devflowinc/trieve",
    "owner": "devflowinc",
    "owner_avatar": "https://avatars.githubusercontent.com/u/122049913?v=4",
-   "stars": 2725,
+   "stars": 2726,
    "forks": 254,
    "open_issues": 3,
    "language": "Rust",
@@ -5438,7 +5479,7 @@
    ],
    "category": "Vector Databases",
    "momentum": 36,
-   "rank": 164
+   "rank": 165
   },
   {
    "name": "Awesome-GraphRAG",
@@ -5466,7 +5507,7 @@
    ],
    "category": "Graph RAG",
    "momentum": 36,
-   "rank": 165
+   "rank": 166
   },
   {
    "name": "rag-cookbooks",
@@ -5475,7 +5516,7 @@
    "url": "https://github.com/athina-ai/rag-cookbooks",
    "owner": "athina-ai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/139258696?v=4",
-   "stars": 2582,
+   "stars": 2583,
    "forks": 329,
    "open_issues": 8,
    "language": "Jupyter Notebook",
@@ -5501,7 +5542,7 @@
    ],
    "category": "Vector Databases",
    "momentum": 36,
-   "rank": 166
+   "rank": 167
   },
   {
    "name": "graph-rag-agent",
@@ -5510,7 +5551,7 @@
    "url": "https://github.com/1517005260/graph-rag-agent",
    "owner": "1517005260",
    "owner_avatar": "https://avatars.githubusercontent.com/u/113491113?v=4",
-   "stars": 2364,
+   "stars": 2365,
    "forks": 322,
    "open_issues": 38,
    "language": "Python",
@@ -5533,7 +5574,7 @@
    ],
    "category": "Graph RAG",
    "momentum": 36,
-   "rank": 167
+   "rank": 168
   },
   {
    "name": "VectorRAG.Net",
@@ -5574,7 +5615,7 @@
    ],
    "category": "Vector Databases",
    "momentum": 36,
-   "rank": 168
+   "rank": 169
   },
   {
    "name": "vector-admin",
@@ -5615,7 +5656,7 @@
    ],
    "category": "Vector Databases",
    "momentum": 35,
-   "rank": 169
+   "rank": 170
   },
   {
    "name": "pgvecto.rs",
@@ -5624,8 +5665,8 @@
    "url": "https://github.com/tensorchord/pgvecto.rs",
    "owner": "tensorchord",
    "owner_avatar": "https://avatars.githubusercontent.com/u/100543303?v=4",
-   "stars": 2188,
-   "forks": 97,
+   "stars": 2189,
+   "forks": 93,
    "open_issues": 77,
    "language": "Rust",
    "license": "Apache-2.0",
@@ -5646,7 +5687,7 @@
    ],
    "category": "RAG Frameworks",
    "momentum": 35,
-   "rank": 170
+   "rank": 171
   },
   {
    "name": "RAG-Survey",
@@ -5673,7 +5714,7 @@
    ],
    "category": "Retrieval & Search",
    "momentum": 34,
-   "rank": 171
+   "rank": 172
   },
   {
    "name": "fastRAG",
@@ -5708,7 +5749,7 @@
    ],
    "category": "Embeddings",
    "momentum": 34,
-   "rank": 172
+   "rank": 173
   },
   {
    "name": "AgenticRAG-Survey",
@@ -5741,7 +5782,7 @@
    ],
    "category": "Retrieval & Search",
    "momentum": 34,
-   "rank": 173
+   "rank": 174
   },
   {
    "name": "rag-from-scratch",
@@ -5772,7 +5813,7 @@
    ],
    "category": "Embeddings",
    "momentum": 34,
-   "rank": 174
+   "rank": 175
   },
   {
    "name": "hyperDB",
@@ -5792,7 +5833,7 @@
    "topics": [],
    "category": "Vector Databases",
    "momentum": 33,
-   "rank": 175
+   "rank": 176
   },
   {
    "name": "codefuse-chatbot",
@@ -5802,7 +5843,7 @@
    "owner": "codefuse-ai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/143480819?v=4",
    "stars": 1291,
-   "forks": 146,
+   "forks": 145,
    "open_issues": 8,
    "language": "Python",
    "license": "NOASSERTION",
@@ -5824,7 +5865,7 @@
    ],
    "category": "RAG Frameworks",
    "momentum": 33,
-   "rank": 176
+   "rank": 177
   },
   {
    "name": "MODULAR-RAG-MCP-SERVER",
@@ -5833,8 +5874,8 @@
    "url": "https://github.com/jerry-ai-dev/MODULAR-RAG-MCP-SERVER",
    "owner": "jerry-ai-dev",
    "owner_avatar": "https://avatars.githubusercontent.com/u/256014702?v=4",
-   "stars": 1218,
-   "forks": 281,
+   "stars": 1219,
+   "forks": 282,
    "open_issues": 5,
    "language": "Python",
    "license": "",
@@ -5844,7 +5885,7 @@
    "topics": [],
    "category": "Retrieval & Search",
    "momentum": 33,
-   "rank": 177
+   "rank": 178
   },
   {
    "name": "canopy",
@@ -5869,7 +5910,7 @@
    ],
    "category": "Retrieval & Search",
    "momentum": 32,
-   "rank": 178
+   "rank": 179
   },
   {
    "name": "simple-local-rag",
@@ -5889,7 +5930,7 @@
    "topics": [],
    "category": "Retrieval & Search",
    "momentum": 32,
-   "rank": 179
+   "rank": 180
   },
   {
    "name": "VRAG",
@@ -5898,7 +5939,7 @@
    "url": "https://github.com/Alibaba-NLP/VRAG",
    "owner": "Alibaba-NLP",
    "owner_avatar": "https://avatars.githubusercontent.com/u/64211549?v=4",
-   "stars": 992,
+   "stars": 991,
    "forks": 97,
    "open_issues": 4,
    "language": "Python",
@@ -5909,7 +5950,7 @@
    "topics": [],
    "category": "Retrieval & Search",
    "momentum": 32,
-   "rank": 180
+   "rank": 181
   },
   {
    "name": "KG_RAG",
@@ -5950,7 +5991,7 @@
    ],
    "category": "Graph RAG",
    "momentum": 32,
-   "rank": 181
+   "rank": 182
   },
   {
    "name": "embedJs",
@@ -5990,7 +6031,7 @@
    ],
    "category": "Embeddings",
    "momentum": 32,
-   "rank": 182
+   "rank": 183
   },
   {
    "name": "MegaMemory",
@@ -5999,7 +6040,7 @@
    "url": "https://github.com/0xK3vin/MegaMemory",
    "owner": "0xK3vin",
    "owner_avatar": "https://avatars.githubusercontent.com/u/17069304?v=4",
-   "stars": 943,
+   "stars": 945,
    "forks": 105,
    "open_issues": 4,
    "language": "TypeScript",
@@ -6026,7 +6067,7 @@
    ],
    "category": "Graph RAG",
    "momentum": 31,
-   "rank": 183
+   "rank": 184
   },
   {
    "name": "lantern",
@@ -6066,7 +6107,7 @@
    ],
    "category": "Vector Databases",
    "momentum": 31,
-   "rank": 184
+   "rank": 185
   },
   {
    "name": "sgpt",
@@ -6097,7 +6138,7 @@
    ],
    "category": "Embeddings",
    "momentum": 31,
-   "rank": 185
+   "rank": 186
   },
   {
    "name": "vectordb",
@@ -6123,7 +6164,7 @@
    ],
    "category": "Embeddings",
    "momentum": 31,
-   "rank": 186
+   "rank": 187
   },
   {
    "name": "context-portal",
@@ -6143,7 +6184,7 @@
    "topics": [],
    "category": "Graph RAG",
    "momentum": 31,
-   "rank": 187
+   "rank": 188
   },
   {
    "name": "semantic-search-nextjs-pinecone-langchain-chatgpt",
@@ -6168,7 +6209,7 @@
    ],
    "category": "Retrieval & Search",
    "momentum": 30,
-   "rank": 188
+   "rank": 189
   },
   {
    "name": "ViDoRAG",
@@ -6188,7 +6229,7 @@
    "topics": [],
    "category": "Ingestion & Parsing",
    "momentum": 30,
-   "rank": 189
+   "rank": 190
   },
   {
    "name": "FLARE",
@@ -6208,7 +6249,7 @@
    "topics": [],
    "category": "Retrieval & Search",
    "momentum": 30,
-   "rank": 190
+   "rank": 191
   },
   {
    "name": "EasyRAG",
@@ -6244,7 +6285,7 @@
    ],
    "category": "Retrieval & Search",
    "momentum": 30,
-   "rank": 191
+   "rank": 192
   },
   {
    "name": "RAG-Driven-Generative-AI",
@@ -6284,7 +6325,7 @@
    ],
    "category": "Vector Databases",
    "momentum": 30,
-   "rank": 192
+   "rank": 193
   },
   {
    "name": "similarity-search-kit",
@@ -6316,7 +6357,7 @@
    ],
    "category": "Embeddings",
    "momentum": 29,
-   "rank": 193
+   "rank": 194
   },
   {
    "name": "embedding_studio",
@@ -6349,7 +6390,7 @@
    ],
    "category": "Vector Databases",
    "momentum": 27,
-   "rank": 194
+   "rank": 195
   },
   {
    "name": "arag",
@@ -6358,7 +6399,7 @@
    "url": "https://github.com/Ayanami0730/arag",
    "owner": "Ayanami0730",
    "owner_avatar": "https://avatars.githubusercontent.com/u/128774122?v=4",
-   "stars": 369,
+   "stars": 370,
    "forks": 62,
    "open_issues": 6,
    "language": "Python",
@@ -6380,7 +6421,7 @@
    ],
    "category": "Graph RAG",
    "momentum": 27,
-   "rank": 195
+   "rank": 196
   },
   {
    "name": "open-assistant-api",
@@ -6418,7 +6459,7 @@
    ],
    "category": "RAG Frameworks",
    "momentum": 27,
-   "rank": 196
+   "rank": 197
   },
   {
    "name": "RAGLAB",
@@ -6443,7 +6484,7 @@
    ],
    "category": "Retrieval & Search",
    "momentum": 26,
-   "rank": 197
+   "rank": 198
   },
   {
    "name": "revery",
@@ -6469,7 +6510,7 @@
    ],
    "category": "Embeddings",
    "momentum": 26,
-   "rank": 198
+   "rank": 199
   },
   {
    "name": "twelvet",
@@ -6502,7 +6543,7 @@
    ],
    "category": "RAG Frameworks",
    "momentum": 25,
-   "rank": 199
+   "rank": 200
   },
   {
    "name": "SuperGlobal",
@@ -6526,26 +6567,6 @@
     "imageretrieval"
    ],
    "category": "Reranking",
-   "momentum": 25,
-   "rank": 200
-  },
-  {
-   "name": "CTI-RAG",
-   "full_name": "Ais1on/CTI-RAG",
-   "slug": "ais1on-cti-rag",
-   "url": "https://github.com/Ais1on/CTI-RAG",
-   "owner": "Ais1on",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/76654747?v=4",
-   "stars": 243,
-   "forks": 18,
-   "open_issues": 0,
-   "language": "Python",
-   "license": "GPL-3.0",
-   "pushed_at": "2026-05-12T07:19:10Z",
-   "created_at": "2026-04-11T14:46:53Z",
-   "description": "CTI-RAG is a Retrieval-Augmented Generation (RAG) framework for Cyber Threat Intelligence (CTI), integrating knowledge graph and causal reasoning capabilities to provide security analysts with an intelligent threat intelligence analysis tool.",
-   "topics": [],
-   "category": "Graph RAG",
    "momentum": 25,
    "rank": 201
   },
@@ -6596,7 +6617,7 @@
     "vector-search"
    ],
    "category": "Vector Databases",
-   "momentum": 23,
+   "momentum": 22,
    "rank": 203
   },
   {
