@@ -480,6 +480,30 @@
         }
       ],
       "evidence_sha256": "5389bfb1c032e15da490cdc923cb87820fce84b04a369176fc7ed3cc852fba90"
+    },
+    {
+      "slug": "sciphi-ai-r2r",
+      "entity": "SciPhi-AI/R2R",
+      "canonical_url": "https://rag.kymatalabs.com/p/sciphi-ai-r2r/",
+      "previous_repository": "https://github.com/SciPhi-AI/R2R",
+      "repository": "https://github.com/ehl-markets/R2R",
+      "summary": "Publisher description of SciPhi-AI/R2R: SoTA production-ready AI retrieval system. Agentic Retrieval-Augmented Generation (RAG) with a RESTful API. The saved 2026-12-11 catalog classified it under Retrieval & Search.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Retrieval & Search work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements. GitHub now resolves SciPhi-AI/R2R to ehl-markets/R2R. Confirm the current scope under that name.",
+      "last_catalog_snapshot": "2026-12-11T02:21:17.786996+00:00",
+      "reviewed_on": "2026-12-12",
+      "last_successful_source_commit": "47221d7e21b958b4699d0e327b67f8e838bcd400",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-12 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/ehl-markets/R2R/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "74e0977922cf0633922a3eac12dbd6ea05ee4da2b8e43d6e49213a824973740d",
+          "blob_sha": "c7f392902d1cf5a233d6c6befa9e14e1bf04cf76"
+        }
+      ],
+      "evidence_sha256": "74e0977922cf0633922a3eac12dbd6ea05ee4da2b8e43d6e49213a824973740d"
     }
   ],
   "retirements": [],
