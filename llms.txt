@@ -2,7 +2,7 @@
 
 > The RAG Index: a source-backed catalog published by Kymata Labs.
 
-Snapshot collected: 2026-12-14T00:34:13.974317+00:00
+Snapshot collected: 2026-12-15T06:11:24.420942+00:00
 Current catalog records: 220
 
 ## Sources and interpretation
@@ -25,17 +25,17 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [Graphify-Labs/graphify](https://rag.kymatalabs.com/p/graphify-labs-graphify/) — Graph RAG
 - [Shubhamsaboo/awesome-llm-apps](https://rag.kymatalabs.com/p/shubhamsaboo-awesome-llm-apps/) — Collections
 - [infiniflow/ragflow](https://rag.kymatalabs.com/p/infiniflow-ragflow/) — Retrieval & Search
-- [headroomlabs-ai/headroom](https://rag.kymatalabs.com/p/headroomlabs-ai-headroom/) — Ingestion & Parsing
-- [PaddlePaddle/PaddleOCR](https://rag.kymatalabs.com/p/paddlepaddle-paddleocr/) — Ingestion & Parsing
-- [HKUDS/DeepTutor](https://rag.kymatalabs.com/p/hkuds-deeptutor/) — RAG Frameworks
 - [unclecode/crawl4ai](https://rag.kymatalabs.com/p/unclecode-crawl4ai/) — Ingestion & Parsing
+- [headroomlabs-ai/headroom](https://rag.kymatalabs.com/p/headroomlabs-ai-headroom/) — Ingestion & Parsing
+- [HKUDS/DeepTutor](https://rag.kymatalabs.com/p/hkuds-deeptutor/) — RAG Frameworks
+- [PaddlePaddle/PaddleOCR](https://rag.kymatalabs.com/p/paddlepaddle-paddleocr/) — Ingestion & Parsing
 - [bojieli/ai-agent-book](https://rag.kymatalabs.com/p/bojieli-ai-agent-book/) — RAG Frameworks
 - [meilisearch/meilisearch](https://rag.kymatalabs.com/p/meilisearch-meilisearch/) — Retrieval & Search
 - [CherryHQ/cherry-studio](https://rag.kymatalabs.com/p/cherryhq-cherry-studio/) — RAG Frameworks
 - [run-llama/llama_index](https://rag.kymatalabs.com/p/run-llama-llama-index/) — Ingestion & Parsing
 - [LibreChat-AI/LibreChat](https://rag.kymatalabs.com/p/librechat-ai-librechat/) — RAG Frameworks
 - [milvus-io/milvus](https://rag.kymatalabs.com/p/milvus-io-milvus/) — Vector Databases
-- [langchain-ai/langgraph](https://rag.kymatalabs.com/p/langchain-ai-langgraph/) — Graph RAG
+- [langchain-ai/langgraph](https://rag.kymatalabs.com/p/langchain-ai-langgraph/) — RAG Frameworks
 - [VectifyAI/PageIndex](https://rag.kymatalabs.com/p/vectifyai-pageindex/) — Ingestion & Parsing
 - [HKUDS/LightRAG](https://rag.kymatalabs.com/p/hkuds-lightrag/) — Graph RAG
 - [virgiliojr94/book-to-skill](https://rag.kymatalabs.com/p/virgiliojr94-book-to-skill/) — Ingestion & Parsing
@@ -43,24 +43,24 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [Tencent/WeKnora](https://rag.kymatalabs.com/p/tencent-weknora/) — Reranking
 - [microsoft/graphrag](https://rag.kymatalabs.com/p/microsoft-graphrag/) — Graph RAG
 - [qdrant/qdrant](https://rag.kymatalabs.com/p/qdrant-qdrant/) — Vector Databases
+- [datawhalechina/happy-llm](https://rag.kymatalabs.com/p/datawhalechina-happy-llm/) — RAG Frameworks
 - [onyx-dot-app/onyx](https://rag.kymatalabs.com/p/onyx-dot-app-onyx/) — Retrieval & Search
 - [getzep/graphiti](https://rag.kymatalabs.com/p/getzep-graphiti/) — Graph RAG
 - [opendataloader-project/opendataloader-pdf](https://rag.kymatalabs.com/p/opendataloader-project-opendataloader-pdf/) — Ingestion & Parsing
-- [ItzCrazyKns/Vane](https://rag.kymatalabs.com/p/itzcrazykns-vane/) — RAG Frameworks
 - [deepset-ai/haystack](https://rag.kymatalabs.com/p/deepset-ai-haystack/) — Retrieval & Search
+- [ItzCrazyKns/Vane](https://rag.kymatalabs.com/p/itzcrazykns-vane/) — RAG Frameworks
 - [HKUDS/RAG-Anything](https://rag.kymatalabs.com/p/hkuds-rag-anything/) — Retrieval & Search
 - [huggingface/sentence-transformers](https://rag.kymatalabs.com/p/huggingface-sentence-transformers/) — Reranking
 - [weaviate/weaviate](https://rag.kymatalabs.com/p/weaviate-weaviate/) — Vector Databases
 - [alibaba/zvec](https://rag.kymatalabs.com/p/alibaba-zvec/) — Vector Databases
+- [StarTrail-org/LEANN](https://rag.kymatalabs.com/p/startrail-org-leann/) — Retrieval & Search
 - [neuml/txtai](https://rag.kymatalabs.com/p/neuml-txtai/) — Embeddings
 - [langchain4j/langchain4j](https://rag.kymatalabs.com/p/langchain4j-langchain4j/) — Vector Databases
 - [simular-ai/Agent-S](https://rag.kymatalabs.com/p/simular-ai-agent-s/) — Retrieval & Search
-- [StarTrail-org/LEANN](https://rag.kymatalabs.com/p/startrail-org-leann/) — Retrieval & Search
 - [lancedb/lancedb](https://rag.kymatalabs.com/p/lancedb-lancedb/) — Vector Databases
 - [LearningCircuit/local-deep-research](https://rag.kymatalabs.com/p/learningcircuit-local-deep-research/) — Ingestion & Parsing
 - [paradedb/paradedb](https://rag.kymatalabs.com/p/paradedb-paradedb/) — Ingestion & Parsing
 - [databendlabs/databend](https://rag.kymatalabs.com/p/databendlabs-databend/) — RAG Frameworks
-- [WangRongsheng/awesome-LLM-resources](https://rag.kymatalabs.com/p/wangrongsheng-awesome-llm-resources/) — Retrieval & Search
 - [MariaDB/server](https://rag.kymatalabs.com/p/mariadb-server/) — RAG Frameworks
 
 <!-- Kymata discovery capabilities -->
