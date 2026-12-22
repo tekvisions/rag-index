@@ -527,6 +527,29 @@
         }
       ],
       "evidence_sha256": "97e68d5868dc59a4d072fc2cbf5d4efc4db1b645f767b69219a745dab804cd27"
+    },
+    {
+      "slug": "twelvet-projects-twelvet",
+      "entity": "twelvet-projects/twelvet",
+      "canonical_url": "https://rag.kymatalabs.com/p/twelvet-projects-twelvet/",
+      "repository": "https://github.com/twelvet-projects/twelvet",
+      "summary": "The saved 2026-12-21 catalog classified twelvet-projects/twelvet under RAG Frameworks; the publisher description is not in English, so see the README for scope.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for RAG Frameworks work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-21T18:39:56.763820+00:00",
+      "reviewed_on": "2026-12-22",
+      "last_successful_source_commit": "ef8844d18ce5b5951ef460e17b2d7d2ace4c655b",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-22 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/twelvet-projects/twelvet/blob/master/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "fb089eda48d4076371a360bb58716ce064ec3746d2929de324162e62fe55b806",
+          "blob_sha": "32bcee04d7063d144017845061f8be8c26fa426e"
+        }
+      ],
+      "evidence_sha256": "fb089eda48d4076371a360bb58716ce064ec3746d2929de324162e62fe55b806"
     }
   ],
   "retirements": [],
