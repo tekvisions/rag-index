@@ -2,7 +2,7 @@
 
 > The RAG Index: a source-backed catalog published by Kymata Labs.
 
-Snapshot collected: 2026-12-22T16:30:05.234370+00:00
+Snapshot collected: 2026-12-23T16:19:25.676874+00:00
 Current catalog records: 220
 
 ## Sources and interpretation
@@ -46,13 +46,13 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [qdrant/qdrant](https://rag.kymatalabs.com/p/qdrant-qdrant/) — Vector Databases
 - [onyx-dot-app/onyx](https://rag.kymatalabs.com/p/onyx-dot-app-onyx/) — Retrieval & Search
 - [getzep/graphiti](https://rag.kymatalabs.com/p/getzep-graphiti/) — Graph RAG
-- [datawhalechina/happy-llm](https://rag.kymatalabs.com/p/datawhalechina-happy-llm/) — RAG Frameworks
-- [deepset-ai/haystack](https://rag.kymatalabs.com/p/deepset-ai-haystack/) — Retrieval & Search
 - [opendataloader-project/opendataloader-pdf](https://rag.kymatalabs.com/p/opendataloader-project-opendataloader-pdf/) — Ingestion & Parsing
+- [deepset-ai/haystack](https://rag.kymatalabs.com/p/deepset-ai-haystack/) — Retrieval & Search
+- [datawhalechina/happy-llm](https://rag.kymatalabs.com/p/datawhalechina-happy-llm/) — RAG Frameworks
 - [HKUDS/RAG-Anything](https://rag.kymatalabs.com/p/hkuds-rag-anything/) — Retrieval & Search
-- [ItzCrazyKns/Vane](https://rag.kymatalabs.com/p/itzcrazykns-vane/) — RAG Frameworks
 - [huggingface/sentence-transformers](https://rag.kymatalabs.com/p/huggingface-sentence-transformers/) — Reranking
 - [weaviate/weaviate](https://rag.kymatalabs.com/p/weaviate-weaviate/) — Vector Databases
+- [ItzCrazyKns/Vane](https://rag.kymatalabs.com/p/itzcrazykns-vane/) — RAG Frameworks
 - [alibaba/zvec](https://rag.kymatalabs.com/p/alibaba-zvec/) — Vector Databases
 - [StarTrail-org/LEANN](https://rag.kymatalabs.com/p/startrail-org-leann/) — Retrieval & Search
 - [neuml/txtai](https://rag.kymatalabs.com/p/neuml-txtai/) — Embeddings
