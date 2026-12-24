@@ -550,6 +550,30 @@
         }
       ],
       "evidence_sha256": "fb089eda48d4076371a360bb58716ce064ec3746d2929de324162e62fe55b806"
+    },
+    {
+      "slug": "buaadreamer-easyrag",
+      "entity": "BUAADreamer/EasyRAG",
+      "canonical_url": "https://rag.kymatalabs.com/p/buaadreamer-easyrag/",
+      "previous_repository": "https://github.com/BUAADreamer/EasyRAG",
+      "repository": "https://github.com/SpeedAI-Lab/EasyRAG",
+      "summary": "The saved 2026-12-23 catalog classified BUAADreamer/EasyRAG under Retrieval & Search; the publisher description is not in English, so see the README for scope.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Retrieval & Search work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements. GitHub now resolves BUAADreamer/EasyRAG to SpeedAI-Lab/EasyRAG. Confirm the current scope under that name.",
+      "last_catalog_snapshot": "2026-12-23T16:19:25.676874+00:00",
+      "reviewed_on": "2026-12-24",
+      "last_successful_source_commit": "4129068d5e5427640b1bb88366b262d33c0627b0",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-24 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/SpeedAI-Lab/EasyRAG/blob/master/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "e9ea0d7d04e464f36e6d11ad3bafc955ad145ceb2634fcd961080656fd849b24",
+          "blob_sha": "1f9e388540ea95ed12f42cc3f29fd399ab98262a"
+        }
+      ],
+      "evidence_sha256": "e9ea0d7d04e464f36e6d11ad3bafc955ad145ceb2634fcd961080656fd849b24"
     }
   ],
   "retirements": [],
