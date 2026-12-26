@@ -574,6 +574,75 @@
         }
       ],
       "evidence_sha256": "e9ea0d7d04e464f36e6d11ad3bafc955ad145ceb2634fcd961080656fd849b24"
+    },
+    {
+      "slug": "fate-ubw-raglab",
+      "entity": "fate-ubw/RAGLAB",
+      "canonical_url": "https://rag.kymatalabs.com/p/fate-ubw-raglab/",
+      "repository": "https://github.com/fate-ubw/RAGLAB",
+      "summary": "Publisher description of fate-ubw/RAGLAB: [EMNLP 2024: Demo Oral] RAGLAB: A Modular and Research-Oriented Unified Framework for Retrieval-Augmented Generation. The saved 2026-12-25 catalog classified it under Retrieval & Search.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Retrieval & Search work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-25T16:16:39.171527+00:00",
+      "reviewed_on": "2026-12-26",
+      "last_successful_source_commit": "afc579ad87d6b7b82db09bd5daeae85b9b62acb1",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-26 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/fate-ubw/RAGLAB/blob/main/readme.md",
+          "title": "Publisher README",
+          "evidence_sha256": "f6c8539d8f4225ca7be9c774a2c9bde71bb2718b1a80a9eff112d61f7cb5ce53",
+          "blob_sha": "f32cb1b7e3142798dceac0b73b35eacbff8490eb"
+        }
+      ],
+      "evidence_sha256": "f6c8539d8f4225ca7be9c774a2c9bde71bb2718b1a80a9eff112d61f7cb5ce53"
+    },
+    {
+      "slug": "thesephist-revery",
+      "entity": "thesephist/revery",
+      "canonical_url": "https://rag.kymatalabs.com/p/thesephist-revery/",
+      "repository": "https://github.com/thesephist/revery",
+      "summary": "Publisher description of thesephist/revery: A personal semantic search engine capable of surfacing relevant bookmarks, journal entries, notes, blogs, contacts, and more, built on an efficient document embedding algorithm and Monocle's personal search index. The saved 2026-12-25 catalog classified it under Embeddings.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Embeddings work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-25T16:16:39.171527+00:00",
+      "reviewed_on": "2026-12-26",
+      "last_successful_source_commit": "afc579ad87d6b7b82db09bd5daeae85b9b62acb1",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-26 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/thesephist/revery/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "d1afcaea3810416ee7c06b9d6caa72c73e74dad3ba554a9e7bc027c9a92907ec",
+          "blob_sha": "5b3898bbcf127e64d5f01591c6d2d9013866eb89"
+        }
+      ],
+      "evidence_sha256": "d1afcaea3810416ee7c06b9d6caa72c73e74dad3ba554a9e7bc027c9a92907ec"
+    },
+    {
+      "slug": "yigtwxx-awesome-rag-production",
+      "entity": "Yigtwxx/awesome-rag-production",
+      "canonical_url": "https://rag.kymatalabs.com/p/yigtwxx-awesome-rag-production/",
+      "repository": "https://github.com/Yigtwxx/awesome-rag-production",
+      "summary": "Publisher description of Yigtwxx/awesome-rag-production: A curated list of battle-tested tools, frameworks, and best practices for building scalable, production-grade Retrieval-Augmented Generation (RAG) systems. The saved 2026-12-25 catalog classified it under Embeddings.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Embeddings work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-25T16:16:39.171527+00:00",
+      "reviewed_on": "2026-12-26",
+      "last_successful_source_commit": "afc579ad87d6b7b82db09bd5daeae85b9b62acb1",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-26 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/Yigtwxx/awesome-rag-production/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "228b6337b6fd5114ad0fbc43899ebb3936eb62405d1eff3864b33b313087bfcf",
+          "blob_sha": "6d60b285742eae6b8f06c7a4390fb542eae4228f"
+        }
+      ],
+      "evidence_sha256": "228b6337b6fd5114ad0fbc43899ebb3936eb62405d1eff3864b33b313087bfcf"
     }
   ],
   "retirements": [],
