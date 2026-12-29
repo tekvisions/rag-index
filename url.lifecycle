@@ -643,6 +643,29 @@
         }
       ],
       "evidence_sha256": "228b6337b6fd5114ad0fbc43899ebb3936eb62405d1eff3864b33b313087bfcf"
+    },
+    {
+      "slug": "calmrocks-ai-engineer-notebooks",
+      "entity": "calmrocks/ai-engineer-notebooks",
+      "canonical_url": "https://rag.kymatalabs.com/p/calmrocks-ai-engineer-notebooks/",
+      "repository": "https://github.com/calmrocks/ai-engineer-notebooks",
+      "summary": "Publisher description of calmrocks/ai-engineer-notebooks: Free, hands-on AI Engineering course in Python notebooks. Build RAG, AI agents, and LLM evals from scratch with raw APIs, without LangChain or agent frameworks. Covers tool calling, hybrid search, MCP, prompt injection, LLMOps, and model serving. Runs in Google Colab on a free API key. The saved 2026-12-28 catalog classified it under Retrieval & Search.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Retrieval & Search work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-28T19:48:11.706816+00:00",
+      "reviewed_on": "2026-12-29",
+      "last_successful_source_commit": "0fe61a4a4cc8eed66614faa8e9d3c469d55e156c",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-29 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/calmrocks/ai-engineer-notebooks/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "5e3943a7170602aacbcc604cab7d09cf38321008ce1108d3c8b187962b83dbb7",
+          "blob_sha": "619c17eb90e54c0976c682c8fccf8e2c1959d59b"
+        }
+      ],
+      "evidence_sha256": "5e3943a7170602aacbcc604cab7d09cf38321008ce1108d3c8b187962b83dbb7"
     }
   ],
   "retirements": [],
